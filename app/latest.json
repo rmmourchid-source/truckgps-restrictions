@@ -1,6 +1,6 @@
 {
-  "version_code": 95,
-  "version_name": "1.95",
+  "version_code": 96,
+  "version_name": "1.96",
   "min_version_code": 0,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
@@ -17,8 +17,7 @@
     "incidents_per_phone_month": 250,
     "incident_interval_min": 10,
     "map_while_navigating": true,
-    "map_tiles_per_phone_month": 60000,
-    "tile_counter": true
+    "map_minutes_per_phone_month": 1800
   },
   "geoapify": {
     "matching_per_phone_day": 300
