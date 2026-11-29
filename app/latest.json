@@ -1,16 +1,16 @@
 {
-  "version_code": 96,
-  "version_name": "1.96",
+  "version_code": 97,
+  "version_name": "1.97",
   "min_version_code": 0,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• While navigating, the map is now TomTom's driving map: the route line sits exactly on the road. The free map is used when you are not navigating.",
-    "ar": "• أثناء الملاحة أصبحت الخريطة هي خريطة القيادة من TomTom: خط المسار يكون تمامًا فوق الطريق. الخريطة المجانية تُستعمل عندما لا تكون في الملاحة.",
-    "es": "• Durante la navegación el mapa es ahora el mapa de conducción de TomTom: la línea de ruta va justo sobre la carretera. Fuera de la navegación se usa el mapa gratuito.",
-    "fr": "• Pendant la navigation, la carte est maintenant la carte de conduite TomTom : la ligne d'itinéraire est exactement sur la route. Hors navigation, la carte gratuite est utilisée.",
-    "ru": "• Во время навигации теперь используется карта TomTom: линия маршрута точно на дороге. Вне навигации — бесплатная карта.",
-    "de": "• Während der Navigation ist die Karte jetzt die TomTom-Fahrkarte: Die Routenlinie liegt genau auf der Straße. Ohne Navigation wird die kostenlose Karte genutzt."
+    "en": "• New TruckGPS app icon.",
+    "ar": "• أيقونة جديدة لتطبيق TruckGPS.",
+    "es": "• Nuevo icono de la aplicación TruckGPS.",
+    "fr": "• Nouvelle icône de l'application TruckGPS.",
+    "ru": "• Новый значок приложения TruckGPS.",
+    "de": "• Neues App-Symbol für TruckGPS."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
