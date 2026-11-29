@@ -1,21 +1,24 @@
 {
-  "version_code": 94,
-  "version_name": "1.94",
+  "version_code": 95,
+  "version_name": "1.95",
   "min_version_code": 0,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• Routes now start in the direction the truck is facing: no more loops round a block to turn around, and recalculations go forward.\n• A truck ban right after the start is now avoided.\n• While recalculating, the old route turns grey.",
-    "ar": "• المسار يبدأ الآن في اتجاه الشاحنة: لا مزيد من الدوران حول الحي، وإعادة الحساب تكون إلى الأمام.\n• يتم الآن تفادي منع الشاحنات مباشرة بعد الانطلاق.\n• أثناء إعادة الحساب يصبح المسار القديم رماديًا.",
-    "es": "• Las rutas empiezan ahora en la dirección del camión: sin vueltas a la manzana, y los recálculos van hacia delante.\n• Ahora se evita una prohibición de camiones justo después de la salida.\n• Al recalcular, la ruta anterior se vuelve gris.",
-    "fr": "• Les itinéraires partent maintenant dans le sens du camion : plus de tour du pâté de maisons, et les recalculs vont vers l'avant.\n• Une interdiction poids lourds juste après le départ est maintenant évitée.\n• Pendant le recalcul, l'ancien itinéraire devient gris.",
-    "ru": "• Маршрут теперь начинается в направлении движения грузовика: без объезда квартала, перестроение — вперёд.\n• Запрет для грузовиков сразу после старта теперь объезжается.\n• Во время перестроения старый маршрут становится серым.",
-    "de": "• Routen starten jetzt in Fahrtrichtung des LKW: keine Schleife um den Block mehr, Neuberechnungen gehen nach vorne.\n• Ein LKW-Verbot direkt nach dem Start wird jetzt umfahren.\n• Während der Neuberechnung wird die alte Route grau."
+    "en": "• While navigating, the map is now TomTom's driving map: the route line sits exactly on the road. The free map is used when you are not navigating.",
+    "ar": "• أثناء الملاحة أصبحت الخريطة هي خريطة القيادة من TomTom: خط المسار يكون تمامًا فوق الطريق. الخريطة المجانية تُستعمل عندما لا تكون في الملاحة.",
+    "es": "• Durante la navegación el mapa es ahora el mapa de conducción de TomTom: la línea de ruta va justo sobre la carretera. Fuera de la navegación se usa el mapa gratuito.",
+    "fr": "• Pendant la navigation, la carte est maintenant la carte de conduite TomTom : la ligne d'itinéraire est exactement sur la route. Hors navigation, la carte gratuite est utilisée.",
+    "ru": "• Во время навигации теперь используется карта TomTom: линия маршрута точно на дороге. Вне навигации — бесплатная карта.",
+    "de": "• Während der Navigation ist die Karte jetzt die TomTom-Fahrkarte: Die Routenlinie liegt genau auf der Straße. Ohne Navigation wird die kostenlose Karte genutzt."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
     "incidents_per_phone_month": 250,
-    "incident_interval_min": 10
+    "incident_interval_min": 10,
+    "map_while_navigating": true,
+    "map_tiles_per_phone_month": 60000,
+    "tile_counter": true
   },
   "geoapify": {
     "matching_per_phone_day": 300
