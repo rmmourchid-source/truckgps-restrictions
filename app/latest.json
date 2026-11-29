@@ -1,20 +1,23 @@
 {
-  "version_code": 91,
-  "version_name": "1.91",
+  "version_code": 92,
+  "version_name": "1.92",
   "min_version_code": 0,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• New TruckGPS map look: orange motorways, yellow main roads, bigger street names and road numbers. Day and night.\n• Countries list refreshes when you open it.",
-    "ar": "• مظهر خريطة TruckGPS الجديد: الطرق السيارة بالبرتقالي، الطرق الرئيسية بالأصفر، أسماء الشوارع وأرقام الطرق أكبر. نهارًا وليلًا.\n• قائمة الدول تتحدث عند فتحها.",
-    "es": "• Nuevo aspecto del mapa TruckGPS: autopistas naranjas, carreteras principales amarillas, nombres y números de carretera más grandes. Día y noche.\n• La lista de países se actualiza al abrirla.",
-    "fr": "• Nouveau look de carte TruckGPS : autoroutes orange, routes principales jaunes, noms de rues et numéros de routes plus grands. Jour et nuit.\n• La liste des pays se met à jour à l'ouverture.",
-    "ru": "• Новый вид карты TruckGPS: оранжевые автомагистрали, жёлтые главные дороги, крупнее названия улиц и номера дорог. День и ночь.\n• Список стран обновляется при открытии.",
-    "de": "• Neuer TruckGPS-Kartenstil: orange Autobahnen, gelbe Hauptstraßen, größere Straßennamen und Straßennummern. Tag und Nacht.\n• Länderliste aktualisiert sich beim Öffnen."
+    "en": "• Speed limits now come first from the offline data on your phone (free, works without internet).\n• Lane arrows no longer show the lanes of the previous junction.",
+    "ar": "• حدود السرعة تأتي الآن أولاً من البيانات المحفوظة في هاتفك (مجانية وتعمل بدون إنترنت).\n• أسهم المسارات لم تعد تعرض مسارات التقاطع السابق.",
+    "es": "• Los límites de velocidad vienen primero de los datos sin conexión del teléfono (gratis, funciona sin internet).\n• Las flechas de carril ya no muestran los carriles del cruce anterior.",
+    "fr": "• Les limitations de vitesse viennent d'abord des données hors ligne du téléphone (gratuit, marche sans internet).\n• Les flèches de voie n'affichent plus les voies de l'intersection précédente.",
+    "ru": "• Ограничения скорости теперь сначала берутся из офлайн-данных телефона (бесплатно, работает без интернета).\n• Стрелки полос больше не показывают полосы предыдущего перекрёстка.",
+    "de": "• Tempolimits kommen jetzt zuerst aus den Offline-Daten auf dem Handy (kostenlos, ohne Internet).\n• Spurpfeile zeigen nicht mehr die Spuren der vorherigen Kreuzung."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
     "incidents_per_phone_month": 250,
     "incident_interval_min": 10
+  },
+  "geoapify": {
+    "matching_per_phone_day": 300
   }
 }
