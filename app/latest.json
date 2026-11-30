@@ -1,16 +1,17 @@
 {
-  "version_code": 97,
-  "version_name": "1.97",
-  "min_version_code": 97,
+  "version_code": 99,
+  "version_name": "1.99",
+  "min_version_code": 0,
+  "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• New TruckGPS app icon.",
-    "ar": "• أيقونة جديدة لتطبيق TruckGPS.",
-    "es": "• Nuevo icono de la aplicación TruckGPS.",
-    "fr": "• Nouvelle icône de l'application TruckGPS.",
-    "ru": "• Новый значок приложения TruckGPS.",
-    "de": "• Neues App-Symbol für TruckGPS."
+    "en": "• The app no longer goes under the phone's buttons on Android 15 (END button always reachable).\n• Route overview shows the whole remaining route, with a clearer button.\n• Required updates give 3 days before navigation pauses.\n• Route overview button icon fixed.",
+    "ar": "• التطبيق لم يعد يختفي تحت أزرار الهاتف في أندرويد 15 (زر الإنهاء دائمًا ظاهر).\n• عرض المسار يُظهر كامل المسار المتبقي، بزر أوضح.\n• التحديثات الضرورية تمنح 3 أيام قبل توقف الملاحة.\n• إصلاح أيقونة زر عرض المسار.",
+    "es": "• La aplicación ya no queda debajo de los botones del teléfono en Android 15 (botón FIN siempre accesible).\n• La vista general muestra toda la ruta restante, con un botón más claro.\n• Las actualizaciones obligatorias dan 3 días antes de pausar la navegación.\n• Icono del botón de vista general corregido.",
+    "fr": "• L'application ne passe plus sous les boutons du téléphone sous Android 15 (bouton FIN toujours accessible).\n• La vue d'ensemble montre tout l'itinéraire restant, avec un bouton plus clair.\n• Les mises à jour obligatoires laissent 3 jours avant la pause de la navigation.\n• Icône du bouton vue d'ensemble corrigée.",
+    "ru": "• На Android 15 приложение больше не уходит под кнопки телефона (кнопка «Завершить» всегда доступна).\n• Обзор маршрута показывает весь оставшийся путь, кнопка стала понятнее.\n• Обязательные обновления дают 3 дня до остановки навигации.\n• Исправлен значок кнопки обзора маршрута.",
+    "de": "• Unter Android 15 liegt die App nicht mehr unter den Handy-Tasten (ENDE-Taste immer erreichbar).\n• Die Routenübersicht zeigt die ganze restliche Route, mit klarerer Taste.\n• Pflicht-Updates lassen 3 Tage, bevor die Navigation pausiert.\n• Symbol der Routenübersicht korrigiert."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
