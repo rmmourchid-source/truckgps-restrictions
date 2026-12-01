@@ -12,7 +12,7 @@ jobs:
   build:
     # Pinned: osmium-tool is a known-good package on Ubuntu 24.04.
     runs-on: ubuntu-24.04
-    timeout-minutes: 355
+    timeout-minutes: 355   # 6 h is GitHub's maximum; the build takes ~4 h
     steps:
       - uses: actions/checkout@v4
 
@@ -26,13 +26,40 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p work
+
+          # One download, retried on ANY error (server busy, connection refused...).
+          fetch() {
+            curl -fsSL --retry "$3" --retry-delay 20 --retry-all-errors --connect-timeout 30 -o "$2" "$1"
+          }
+
+          # Map + border of one region. Geofabrik first; if Geofabrik refuses
+          # this GitHub machine (it blocks busy cloud address ranges), the
+          # same extract from the OpenStreetMap France mirror.
+          get_region() {
+            region="$1"; name="$2"
+            if fetch "https://download.geofabrik.de/$region-latest.osm.pbf" "work/$name.osm.pbf" 5 &&
+               fetch "https://download.geofabrik.de/$region.poly" "work/$name.poly" 5; then
+              echo "   source: geofabrik"
+              return 0
+            fi
+            echo "   Geofabrik not reachable - trying download.openstreetmap.fr"
+            for r in "$region" "$(echo "$region" | tr '-' '_')"; do
+              if fetch "https://download.openstreetmap.fr/extracts/$r-latest.osm.pbf" "work/$name.osm.pbf" 3 &&
+                 fetch "https://download.openstreetmap.fr/polygons/$r.poly" "work/$name.poly" 3; then
+                echo "   source: openstreetmap.fr ($r)"
+                return 0
+              fi
+            done
+            echo "   ERROR: $region could not be downloaded from any source"
+            return 1
+          }
+
           while IFS= read -r region || [ -n "$region" ]; do
             region="$(echo "$region" | xargs)"
             case "$region" in ""|\#*) continue ;; esac
             name="$(basename "$region")"
             echo "== $region"
-            curl -fsSL --retry 3 -o "work/$name.osm.pbf" "https://download.geofabrik.de/$region-latest.osm.pbf"
-            curl -fsSL --retry 3 -o "work/$name.poly" "https://download.geofabrik.de/$region.poly"
+            get_region "$region" "$name"
             osmium tags-filter "work/$name.osm.pbf" \
               nw/maxheight nw/maxheight:physical nw/maxheight:hgv \
               nw/maxwidth nw/maxwidth:physical nw/maxwidth:hgv \
