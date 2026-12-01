@@ -12,7 +12,7 @@ jobs:
   build:
     # Pinned: osmium-tool is a known-good package on Ubuntu 24.04.
     runs-on: ubuntu-24.04
-    timeout-minutes: 240
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
 
