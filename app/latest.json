@@ -1,17 +1,17 @@
 {
-  "version_code": 99,
-  "version_name": "1.99",
+  "version_code": 100,
+  "version_name": "2.00",
   "min_version_code": 0,
   "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• The app no longer goes under the phone's buttons on Android 15 (END button always reachable).\n• Route overview shows the whole remaining route, with a clearer button.\n• Required updates give 3 days before navigation pauses.\n• Route overview button icon fixed.",
-    "ar": "• التطبيق لم يعد يختفي تحت أزرار الهاتف في أندرويد 15 (زر الإنهاء دائمًا ظاهر).\n• عرض المسار يُظهر كامل المسار المتبقي، بزر أوضح.\n• التحديثات الضرورية تمنح 3 أيام قبل توقف الملاحة.\n• إصلاح أيقونة زر عرض المسار.",
-    "es": "• La aplicación ya no queda debajo de los botones del teléfono en Android 15 (botón FIN siempre accesible).\n• La vista general muestra toda la ruta restante, con un botón más claro.\n• Las actualizaciones obligatorias dan 3 días antes de pausar la navegación.\n• Icono del botón de vista general corregido.",
-    "fr": "• L'application ne passe plus sous les boutons du téléphone sous Android 15 (bouton FIN toujours accessible).\n• La vue d'ensemble montre tout l'itinéraire restant, avec un bouton plus clair.\n• Les mises à jour obligatoires laissent 3 jours avant la pause de la navigation.\n• Icône du bouton vue d'ensemble corrigée.",
-    "ru": "• На Android 15 приложение больше не уходит под кнопки телефона (кнопка «Завершить» всегда доступна).\n• Обзор маршрута показывает весь оставшийся путь, кнопка стала понятнее.\n• Обязательные обновления дают 3 дня до остановки навигации.\n• Исправлен значок кнопки обзора маршрута.",
-    "de": "• Unter Android 15 liegt die App nicht mehr unter den Handy-Tasten (ENDE-Taste immer erreichbar).\n• Die Routenübersicht zeigt die ganze restliche Route, mit klarerer Taste.\n• Pflicht-Updates lassen 3 Tage, bevor die Navigation pausiert.\n• Symbol der Routenübersicht korrigiert."
+    "en": "• Fewer recalculations: no new route in the middle of a turn, and no more loops round a block to turn you back.\n• Roads banned for trucks are avoided right up to the last 200 m before your destination.\n• The drive report explains each recalculation.\n• Traffic warnings back to the clear card, nearest jam only.\n• Android 15 screen fix and clearer route overview button.",
+    "ar": "• إعادة حساب أقل: لا مسار جديد في وسط المنعطف، ولا مزيد من الدوران حول الحي للرجوع.\n• تجنب الطرق الممنوعة على الشاحنات حتى آخر 200 م قبل الوجهة.\n• تقرير الرحلة يشرح سبب كل إعادة حساب.\n• عودة بطاقة تنبيه الازدحام الواضحة، لأقرب ازدحام فقط.\n• إصلاح الشاشة في أندرويد 15 وزر عرض المسار أوضح.",
+    "es": "• Menos recálculos: ninguna ruta nueva en mitad de un giro, y se acabaron las vueltas a la manzana para hacerle volver.\n• Las calles prohibidas a camiones se evitan hasta los últimos 200 m antes del destino.\n• El informe del viaje explica cada recálculo.\n• Avisos de tráfico: vuelve la tarjeta clara, solo el atasco más cercano.\n• Corrección de pantalla en Android 15 y botón de vista general más claro.",
+    "fr": "• Moins de recalculs : plus de nouvel itinéraire au milieu d'un virage, ni de boucle autour d'un pâté de maisons pour vous faire revenir.\n• Les routes interdites aux camions sont évitées jusqu'aux 200 derniers mètres avant la destination.\n• Le rapport de conduite explique chaque recalcul.\n• Alertes trafic : retour de la carte claire, bouchon le plus proche uniquement.\n• Correctif d'écran Android 15 et bouton vue d'ensemble plus clair.",
+    "ru": "• Меньше перестроений: нет нового маршрута посреди поворота и больше нет петель вокруг квартала, чтобы развернуть вас.\n• Дороги, запрещённые для грузовиков, объезжаются до последних 200 м перед пунктом назначения.\n• Отчёт о поездке объясняет каждое перестроение.\n• Предупреждения о пробках: снова понятная карточка, только ближайшая пробка.\n• Исправление экрана на Android 15 и более понятная кнопка обзора маршрута.",
+    "de": "• Weniger Neuberechnungen: keine neue Route mitten in einer Kurve und keine Schleifen mehr um einen Block, um Sie zurückzuschicken.\n• Für Lkw gesperrte Straßen werden bis 200 m vor dem Ziel umfahren.\n• Der Fahrbericht erklärt jede Neuberechnung.\n• Stauwarnungen: wieder die klare Karte, nur der nächste Stau.\n• Bildschirm-Korrektur für Android 15 und klarere Routenübersicht-Taste."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
