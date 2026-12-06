@@ -1,17 +1,17 @@
 {
-  "version_code": 106,
-  "version_name": "2.06",
+  "version_code": 107,
+  "version_name": "2.07",
   "min_version_code": 0,
   "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• Junction picture with real road signs: road numbers (AP-8, E-5), cities and exit number, like the sign over the road.\n• No more out-and-back loop at the start: a parked truck keeps its direction, and every route is checked for a turn-around.\n• If the route must turn around, the way back is lighter blue and the voice warns you.",
-    "ar": "• صورة المفترق مع لوحات الطريق الحقيقية: أرقام الطرق (AP-8، E-5)، المدن ورقم المخرج، مثل اللوحة فوق الطريق.\n• لا مزيد من الذهاب والرجوع في بداية الرحلة: الشاحنة المتوقفة تحتفظ باتجاهها، وكل مسار يُفحص.\n• إذا كان المسار يجب أن يرجع، يظهر طريق الرجوع بأزرق فاتح والصوت ينبهك.",
-    "fr": "• Image d'échangeur avec les vrais panneaux : numéros de route (AP-8, E-5), villes et numéro de sortie, comme le panneau au-dessus de la route.\n• Fini l'aller-retour au départ : un camion garé garde sa direction, et chaque itinéraire est vérifié.\n• Si l'itinéraire doit faire demi-tour, le retour est en bleu clair et la voix vous prévient.",
-    "es": "• Imagen del enlace con las señales reales: números de carretera (AP-8, E-5), ciudades y número de salida, como el cartel sobre la vía.\n• Se acabó la ida y vuelta al salir: un camión aparcado conserva su dirección y se revisa cada ruta.\n• Si la ruta debe dar la vuelta, el regreso se ve en azul claro y la voz le avisa.",
-    "ru": "• Картинка развязки с настоящими знаками: номера дорог (AP-8, E-5), города и номер съезда.\n• Больше нет петли «туда и обратно» в начале: стоящий грузовик помнит направление, каждый маршрут проверяется.\n• Если разворот неизбежен, обратный путь светло-синий и голос предупреждает.",
-    "de": "• Kreuzungsbild mit echten Schildern: Straßennummern (AP-8, E-5), Städte und Ausfahrtnummer.\n• Keine Hin-und-zurück-Schleife mehr am Start: ein geparkter Lkw behält seine Richtung, jede Route wird geprüft.\n• Muss die Route wenden, ist der Rückweg hellblau und die Stimme warnt."
+    "en": "• New: radar warnings. Fixed radars on your route with a beep, red card if you are too fast, and section control with your average speed.\n• France: danger zones only; Germany, Switzerland, Belgium: off (local law).\n• ON/OFF in diagnostics → More….",
+    "ar": "• جديد: تنبيهات الرادار. الرادارات الثابتة على طريقك مع صوت تنبيه، بطاقة حمراء إذا كنت مسرعًا، ومراقبة المقطع مع معدل سرعتك.\n• فرنسا: مناطق الخطر فقط؛ ألمانيا، سويسرا، بلجيكا: متوقف (القانون المحلي).\n• تشغيل/إيقاف في التشخيص ← المزيد….",
+    "fr": "• Nouveau : alertes radar. Radars fixes sur votre trajet avec un bip, carte rouge si vous êtes trop rapide, et radar tronçon avec votre vitesse moyenne.\n• France : zones de danger seulement ; Allemagne, Suisse, Belgique : désactivé (loi locale).\n• OUI/NON dans diagnostic → Plus….",
+    "es": "• Nuevo: avisos de radar. Radares fijos en su ruta con un pitido, tarjeta roja si va demasiado rápido y tramo controlado con su velocidad media.\n• Francia: solo zonas de peligro; Alemania, Suiza, Bélgica: desactivado (ley local).\n• SÍ/NO en diagnóstico → Más….",
+    "ru": "• Новое: предупреждения о радарах. Стационарные радары на маршруте со звуком, красная карточка при превышении, контроль участка со средней скоростью.\n• Франция: только опасные зоны; Германия, Швейцария, Бельгия: выключено (местный закон).\n• ВКЛ/ВЫКЛ в диагностике → Ещё….",
+    "de": "• Neu: Radarwarnungen. Feste Blitzer auf der Route mit Ton, rote Karte bei zu hohem Tempo, Abschnittskontrolle mit Durchschnittstempo.\n• Frankreich: nur Gefahrenzonen; Deutschland, Schweiz, Belgien: aus (lokales Recht).\n• AN/AUS in Diagnose → Mehr…."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
