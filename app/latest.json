@@ -1,17 +1,17 @@
 {
-  "version_code": 108,
-  "version_name": "2.08",
+  "version_code": 109,
+  "version_name": "2.09",
   "min_version_code": 0,
   "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• TruckGPS news: important messages (new versions, your licence, road news) as notifications, max 1–2 per week.",
-    "ar": "• أخبار TruckGPS: رسائل مهمة (نسخ جديدة، ترخيصك، أخبار الطريق) كإشعارات، مرة أو مرتين في الأسبوع على الأكثر.",
-    "fr": "• Actualités TruckGPS : messages importants (nouvelles versions, votre licence, infos routières) en notification, 1 à 2 par semaine maximum.",
-    "es": "• Novedades TruckGPS: mensajes importantes (nuevas versiones, su licencia, noticias de carretera) como notificaciones, máx. 1–2 por semana.",
-    "ru": "• Новости TruckGPS: важные сообщения (новые версии, лицензия, дорожные новости) в уведомлениях, не чаще 1–2 раз в неделю.",
-    "de": "• TruckGPS-News: wichtige Nachrichten (neue Versionen, Ihre Lizenz, Straßennews) als Benachrichtigung, höchstens 1–2 pro Woche."
+    "en": "• Spain: official DGT radar list added (fixed radars + section controls), also without internet.",
+    "ar": "• إسبانيا: تمت إضافة القائمة الرسمية للرادارات (DGT): الرادارات الثابتة ومراقبة المقاطع، حتى بدون إنترنت.",
+    "fr": "• Espagne : liste officielle des radars DGT ajoutée (radars fixes + radars tronçon), même sans internet.",
+    "es": "• España: lista oficial de radares de la DGT (radares fijos + tramos), también sin internet.",
+    "ru": "• Испания: добавлен официальный список радаров DGT (стационарные + контроль участка), работает и без интернета.",
+    "de": "• Spanien: offizielle DGT-Radarliste (feste Blitzer + Abschnittskontrollen), auch ohne Internet."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
