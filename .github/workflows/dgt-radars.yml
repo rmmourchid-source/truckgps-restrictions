@@ -1,0 +1,42 @@
+# TruckGPS: official Spanish fixed radars (DGT) -> radars/es.json
+# Runs every day. Only commits when the DGT list changed.
+name: DGT radars (Spain)
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  radars:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download DGT list
+        run: |
+          curl -fsSL --retry 4 --retry-all-errors --retry-delay 20 \
+            -o /tmp/dgt.xml \
+            "https://nap.dgt.es/datex2/dgt/PredefinedLocationsPublication/radares/content.xml"
+          ls -la /tmp/dgt.xml
+
+      - name: Convert to radars/es.json
+        run: |
+          mkdir -p radars
+          python3 scripts/dgt_radars.py /tmp/dgt.xml radars/es.json
+
+      - name: Commit if changed
+        run: |
+          git config user.name "truckgps-bot"
+          git config user.email "truckgps-bot@users.noreply.github.com"
+          git add radars/es.json
+          if git diff --cached --quiet; then
+            echo "No change in the DGT list."
+          else
+            git commit -m "DGT radars update"
+            git push
+          fi
