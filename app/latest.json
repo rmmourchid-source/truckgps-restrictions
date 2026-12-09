@@ -1,17 +1,17 @@
 {
-  "version_code": 107,
-  "version_name": "2.07",
+  "version_code": 108,
+  "version_name": "2.08",
   "min_version_code": 0,
   "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• New: radar warnings. Fixed radars on your route with a beep, red card if you are too fast, and section control with your average speed.\n• France: danger zones only; Germany, Switzerland, Belgium: off (local law).\n• ON/OFF in diagnostics → More….",
-    "ar": "• جديد: تنبيهات الرادار. الرادارات الثابتة على طريقك مع صوت تنبيه، بطاقة حمراء إذا كنت مسرعًا، ومراقبة المقطع مع معدل سرعتك.\n• فرنسا: مناطق الخطر فقط؛ ألمانيا، سويسرا، بلجيكا: متوقف (القانون المحلي).\n• تشغيل/إيقاف في التشخيص ← المزيد….",
-    "fr": "• Nouveau : alertes radar. Radars fixes sur votre trajet avec un bip, carte rouge si vous êtes trop rapide, et radar tronçon avec votre vitesse moyenne.\n• France : zones de danger seulement ; Allemagne, Suisse, Belgique : désactivé (loi locale).\n• OUI/NON dans diagnostic → Plus….",
-    "es": "• Nuevo: avisos de radar. Radares fijos en su ruta con un pitido, tarjeta roja si va demasiado rápido y tramo controlado con su velocidad media.\n• Francia: solo zonas de peligro; Alemania, Suiza, Bélgica: desactivado (ley local).\n• SÍ/NO en diagnóstico → Más….",
-    "ru": "• Новое: предупреждения о радарах. Стационарные радары на маршруте со звуком, красная карточка при превышении, контроль участка со средней скоростью.\n• Франция: только опасные зоны; Германия, Швейцария, Бельгия: выключено (местный закон).\n• ВКЛ/ВЫКЛ в диагностике → Ещё….",
-    "de": "• Neu: Radarwarnungen. Feste Blitzer auf der Route mit Ton, rote Karte bei zu hohem Tempo, Abschnittskontrolle mit Durchschnittstempo.\n• Frankreich: nur Gefahrenzonen; Deutschland, Schweiz, Belgien: aus (lokales Recht).\n• AN/AUS in Diagnose → Mehr…."
+    "en": "• TruckGPS news: important messages (new versions, your licence, road news) as notifications, max 1–2 per week.",
+    "ar": "• أخبار TruckGPS: رسائل مهمة (نسخ جديدة، ترخيصك، أخبار الطريق) كإشعارات، مرة أو مرتين في الأسبوع على الأكثر.",
+    "fr": "• Actualités TruckGPS : messages importants (nouvelles versions, votre licence, infos routières) en notification, 1 à 2 par semaine maximum.",
+    "es": "• Novedades TruckGPS: mensajes importantes (nuevas versiones, su licencia, noticias de carretera) como notificaciones, máx. 1–2 por semana.",
+    "ru": "• Новости TruckGPS: важные сообщения (новые версии, лицензия, дорожные новости) в уведомлениях, не чаще 1–2 раз в неделю.",
+    "de": "• TruckGPS-News: wichtige Nachrichten (neue Versionen, Ihre Lizenz, Straßennews) als Benachrichtigung, höchstens 1–2 pro Woche."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
