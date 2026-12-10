@@ -1,17 +1,17 @@
 {
-  "version_code": 111,
-  "version_name": "2.11",
+  "version_code": 112,
+  "version_name": "2.12",
   "min_version_code": 0,
   "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• Truck bans: clear 'no trucks' and weight limits on your route are now avoided automatically.\n• Safety check: new AVOID ALL button, and you see what the detour costs (+min, +km).\n• Tunnels: marked on the route, and a tunnel card from 800 m (length, height, lights on).",
-    "ar": "• منع الشاحنات: يتم الآن تجنب منع الشاحنات وحدود الوزن الواضحة على مسارك تلقائيًا.\n• فحص السلامة: زر جديد «تجنّب الكل»، وترى تكلفة التحويلة (+دقائق، +كم).\n• الأنفاق: تظهر على المسار، وبطاقة النفق من 800 م (الطول، الارتفاع، شغّل الأضواء).",
-    "fr": "• Interdictions PL : les interdictions claires et limites de poids sur l'itinéraire sont maintenant évitées automatiquement.\n• Vérification : nouveau bouton TOUT ÉVITER et coût du détour affiché (+min, +km).\n• Tunnels : marqués sur l'itinéraire, et une carte tunnel dès 800 m (longueur, hauteur, feux).",
-    "es": "• Prohibiciones de camiones: las prohibiciones claras y límites de peso en tu ruta ahora se evitan automáticamente.\n• Comprobación: nuevo botón EVITAR TODO y ves lo que cuesta el desvío (+min, +km).\n• Túneles: marcados en la ruta y tarjeta de túnel desde 800 m (longitud, altura, luces).",
-    "ru": "• Запреты для грузовиков: явные запреты и ограничения массы на маршруте теперь объезжаются автоматически.\n• Проверка: новая кнопка «ОБЪЕХАТЬ ВСЕ» и стоимость объезда (+мин, +км).\n• Тоннели: отмечены на маршруте, карточка тоннеля за 800 м (длина, высота, фары).",
-    "de": "• Lkw-Verbote: klare Lkw-Verbote und Gewichtslimits auf der Route werden jetzt automatisch umfahren.\n• Sicherheitscheck: neue Taste ALLE UMFAHREN, und die Kosten der Umfahrung (+min, +km) werden angezeigt.\n• Tunnel: auf der Route markiert, Tunnelkarte ab 800 m (Länge, Höhe, Licht an)."
+    "en": "• New ☰ menu: all settings in one place.\n• ADR / dangerous goods: set your tunnel code and load; routes avoid forbidden tunnels.",
+    "ar": "• قائمة ☰ جديدة: كل الإعدادات في مكان واحد.\n• ADR / بضائع خطرة: اختر رمز النفق ونوع الحمولة، والمسار يتجنب الأنفاق الممنوعة.",
+    "fr": "• Nouveau menu ☰ : tous les réglages au même endroit.\n• ADR / marchandises dangereuses : code tunnel et chargement, l'itinéraire évite les tunnels interdits.",
+    "es": "• Nuevo menú ☰: todos los ajustes en un sitio.\n• ADR / mercancías peligrosas: código de túnel y carga; la ruta evita túneles prohibidos.",
+    "ru": "• Новое меню ☰: все настройки в одном месте.\n• ADR / опасные грузы: код тоннеля и груз; маршрут объезжает запрещённые тоннели.",
+    "de": "• Neues ☰-Menü: alle Einstellungen an einem Ort.\n• ADR / Gefahrgut: Tunnelcode und Ladung einstellen; die Route meidet verbotene Tunnel."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
