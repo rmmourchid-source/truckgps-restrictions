@@ -1,17 +1,17 @@
 {
-  "version_code": 109,
-  "version_name": "2.09",
+  "version_code": 110,
+  "version_name": "2.10",
   "min_version_code": 0,
   "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• Spain: official DGT radar list added (fixed radars + section controls), also without internet.",
-    "ar": "• إسبانيا: تمت إضافة القائمة الرسمية للرادارات (DGT): الرادارات الثابتة ومراقبة المقاطع، حتى بدون إنترنت.",
-    "fr": "• Espagne : liste officielle des radars DGT ajoutée (radars fixes + radars tronçon), même sans internet.",
-    "es": "• España: lista oficial de radares de la DGT (radares fijos + tramos), también sin internet.",
-    "ru": "• Испания: добавлен официальный список радаров DGT (стационарные + контроль участка), работает и без интернета.",
-    "de": "• Spanien: offizielle DGT-Radarliste (feste Blitzer + Abschnittskontrollen), auch ohne Internet."
+    "en": "• Radars load much faster (50 km at a time) and cover the whole route.\n• Route overview: see all radars from start to destination.\n• Traffic warnings: one clear card from 3 km, no more double cards.",
+    "ar": "• تحميل الرادارات أسرع بكثير (50 كم في كل مرة) ويشمل الطريق كاملاً.\n• عرض الطريق كاملاً: شاهد جميع الرادارات من البداية إلى الوجهة.\n• تنبيهات حركة المرور: بطاقة واحدة واضحة من 3 كم، بدون بطاقات مكررة.",
+    "fr": "• Les radars se chargent beaucoup plus vite (50 km à la fois) sur tout l'itinéraire.\n• Vue d'ensemble : tous les radars du départ à l'arrivée.\n• Alertes trafic : une seule carte claire à partir de 3 km, plus de doublons.",
+    "es": "• Los radares cargan mucho más rápido (50 km cada vez) en toda la ruta.\n• Vista general: todos los radares del origen al destino.\n• Avisos de tráfico: una sola tarjeta clara desde 3 km, sin tarjetas repetidas.",
+    "ru": "• Радары загружаются гораздо быстрее (по 50 км) по всему маршруту.\n• Обзор маршрута: все радары от старта до цели.\n• Дорожные предупреждения: одна понятная карточка за 3 км, без дублей.",
+    "de": "• Blitzer laden viel schneller (je 50 km) für die ganze Route.\n• Routenübersicht: alle Blitzer vom Start bis zum Ziel.\n• Verkehrswarnungen: eine klare Karte ab 3 km, keine doppelten Karten mehr."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
