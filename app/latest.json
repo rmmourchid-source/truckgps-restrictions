@@ -6,12 +6,12 @@
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• New ☰ menu: all settings in one place.\n• ADR / dangerous goods: set your tunnel code and load; routes avoid forbidden tunnels.",
-    "ar": "• قائمة ☰ جديدة: كل الإعدادات في مكان واحد.\n• ADR / بضائع خطرة: اختر رمز النفق ونوع الحمولة، والمسار يتجنب الأنفاق الممنوعة.",
-    "fr": "• Nouveau menu ☰ : tous les réglages au même endroit.\n• ADR / marchandises dangereuses : code tunnel et chargement, l'itinéraire évite les tunnels interdits.",
-    "es": "• Nuevo menú ☰: todos los ajustes en un sitio.\n• ADR / mercancías peligrosas: código de túnel y carga; la ruta evita túneles prohibidos.",
-    "ru": "• Новое меню ☰: все настройки в одном месте.\n• ADR / опасные грузы: код тоннеля и груз; маршрут объезжает запрещённые тоннели.",
-    "de": "• Neues ☰-Menü: alle Einstellungen an einem Ort.\n• ADR / Gefahrgut: Tunnelcode und Ladung einstellen; die Route meidet verbotene Tunnel."
+    "en": "• New ☰ menu: all settings in one place.\n• ADR / dangerous goods: set your tunnel code and load; routes avoid forbidden tunnels.\n• Radar voice warning at 500 m and a louder beep (menu: Voice + beep / Beep only / Off).\n• Faster-route offers never go back through a truck ban, and close by themselves.\n• Always 3D while driving; tunnel card shows only real tunnel names.",
+    "ar": "• قائمة ☰ جديدة: كل الإعدادات في مكان واحد.\n• ADR / بضائع خطرة: اختر رمز النفق ونوع الحمولة، والمسار يتجنب الأنفاق الممنوعة.\n• تنبيه صوتي للرادار على بعد 500 م وصفارة أقوى (القائمة: صوت + تنبيه / تنبيه فقط / متوقف).\n• اقتراح المسار الأسرع لا يمر أبدًا عبر منع للشاحنات ويُغلق تلقائيًا.\n• عرض ثلاثي الأبعاد دائمًا أثناء القيادة؛ بطاقة النفق تعرض الاسم الحقيقي فقط.",
+    "fr": "• Nouveau menu ☰ : tous les réglages au même endroit.\n• ADR / marchandises dangereuses : code tunnel et chargement, l'itinéraire évite les tunnels interdits.\n• Annonce vocale des radars à 500 m et bip plus fort (menu : Voix + bip / Bip seul / Non).\n• L'itinéraire plus rapide ne repasse jamais par une interdiction PL et se ferme seul.\n• Toujours en 3D en conduite ; la carte tunnel n'affiche que les vrais noms de tunnels.",
+    "es": "• Nuevo menú ☰: todos los ajustes en un sitio.\n• ADR / mercancías peligrosas: código de túnel y carga; la ruta evita túneles prohibidos.\n• Aviso de voz de radar a 500 m y pitido más fuerte (menú: Voz + pitido / Solo pitido / No).\n• La ruta más rápida nunca vuelve a pasar por una prohibición de camiones y se cierra sola.\n• Siempre en 3D al conducir; la tarjeta de túnel solo muestra nombres reales de túneles.",
+    "ru": "• Новое меню ☰: все настройки в одном месте.\n• ADR / опасные грузы: код тоннеля и груз; маршрут объезжает запрещённые тоннели.\n• Голосовое предупреждение о радаре за 500 м и громче сигнал (меню: Голос + сигнал / Только сигнал / Выкл).\n• Более быстрый маршрут никогда не проходит через запрет для грузовиков и закрывается сам.\n• Всегда 3D при движении; в карточке тоннеля только настоящие названия.",
+    "de": "• Neues ☰-Menü: alle Einstellungen an einem Ort.\n• ADR / Gefahrgut: Tunnelcode und Ladung einstellen; die Route meidet verbotene Tunnel.\n• Blitzer-Sprachwarnung bei 500 m und lauterer Ton (Menü: Stimme + Ton / Nur Ton / Aus).\n• Schnellere Route führt nie zurück durch ein Lkw-Verbot und schließt sich selbst.\n• Beim Fahren immer 3D; Tunnelkarte zeigt nur echte Tunnelnamen."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
