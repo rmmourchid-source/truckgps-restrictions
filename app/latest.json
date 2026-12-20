@@ -1,17 +1,17 @@
 {
-  "version_code": 123,
-  "version_name": "2.15.7",
+  "version_code": 126,
+  "version_name": "2.15.10",
   "min_version_code": 0,
   "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• New route card: each option shows time, distance and tolls; arrival time with rests; clear warning lines; big green Start.\n• A restriction with no detour no longer removes the route: the best route is shown with a red warning.\n• Long trips: TomTom gets more time, and one retry after a timeout.",
-    "ar": "• بطاقة مسار جديدة: كل خيار يعرض المدة والمسافة والرسوم، وقت الوصول مع الاستراحات، أسطر تحذير واضحة، وزر بدء أخضر كبير.\n• القيد الذي لا يوجد له طريق بديل لم يعد يحذف المسار: يُعرض أفضل مسار مع تحذير أحمر.\n• الرحلات الطويلة: وقت أطول لـ TomTom ومحاولة ثانية بعد انتهاء المهلة.",
-    "fr": "• Nouvelle carte d'itinéraire : durée, distance et péages pour chaque option ; heure d'arrivée avec repos ; alertes claires ; grand bouton vert Démarrer.\n• Une restriction sans détour ne supprime plus l'itinéraire : le meilleur est affiché avec une alerte rouge.\n• Longs trajets : plus de temps pour TomTom et un nouvel essai après expiration.",
-    "es": "• Nueva tarjeta de ruta: cada opción muestra tiempo, distancia y peajes; llegada con descansos; avisos claros; gran botón verde Iniciar.\n• Una restricción sin desvío ya no borra la ruta: se muestra la mejor con un aviso rojo.\n• Viajes largos: más tiempo para TomTom y un reintento tras agotarse el tiempo.",
-    "ru": "• Новая карточка маршрута: время, расстояние и платные дороги для каждого варианта; прибытие с учётом отдыха; понятные предупреждения; большая зелёная кнопка Старт.\n• Ограничение без объезда больше не удаляет маршрут: показывается лучший с красным предупреждением.\n• Дальние поездки: больше времени для TomTom и повтор после тайм-аута.",
-    "de": "• Neue Routenkarte: Zeit, Strecke und Maut je Option; Ankunft mit Ruhezeiten; klare Warnzeilen; großer grüner Start.\n• Eine Beschränkung ohne Umfahrung löscht die Route nicht mehr: die beste Route wird mit roter Warnung gezeigt.\n• Lange Fahrten: mehr Zeit für TomTom und ein neuer Versuch nach Zeitüberschreitung."
+    "en": "• Radars ahead stay on the map when you zoom or move it; passed radars disappear.\n• New drivers can ask for a free licence on WhatsApp from the licence screen.",
+    "ar": "• الرادارات القادمة تبقى على الخريطة عند التكبير أو التحريك، والرادارات التي تجاوزتها تختفي.\n• يمكن للسائقين الجدد طلب ترخيص مجاني عبر واتساب من شاشة الترخيص.",
+    "fr": "• Les radars à venir restent sur la carte quand vous zoomez ou la déplacez ; les radars passés disparaissent.\n• Les nouveaux chauffeurs peuvent demander une licence gratuite sur WhatsApp depuis l'écran licence.",
+    "es": "• Los radares por delante siguen en el mapa al hacer zoom o moverlo; los ya pasados desaparecen.\n• Los nuevos conductores pueden pedir una licencia gratis por WhatsApp desde la pantalla de licencia.",
+    "ru": "• Радары впереди остаются на карте при масштабировании и перемещении; пройденные исчезают.\n• Новые водители могут запросить бесплатную лицензию в WhatsApp на экране лицензии.",
+    "de": "• Kommende Blitzer bleiben beim Zoomen oder Verschieben auf der Karte; passierte verschwinden.\n• Neue Fahrer können auf dem Lizenzbildschirm per WhatsApp eine kostenlose Lizenz anfragen."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
@@ -25,5 +25,6 @@
   },
   "routing": {
     "send_heading": true
-  }
+  },
+  "support_whatsapp": ""
 }
