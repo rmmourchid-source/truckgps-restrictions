@@ -84,6 +84,16 @@ jobs:
               -o "work/$name.speedseq" --overwrite
             rm -f "work/$name.speed.osm.pbf"
             ls -lh "work/$name.speedseq"
+            # Fixed speed cameras (radars on the phone, TruckGPS 2.15.9).
+            osmium tags-filter "work/$name.osm.pbf" \
+              n/highway=speed_camera \
+              -o "work/$name.cams.osm.pbf" --overwrite
+            osmium export "work/$name.cams.osm.pbf" \
+              -c build/export-config.json \
+              -f geojsonseq -x print_record_separator=false \
+              -o "work/$name.camseq" --overwrite
+            rm -f "work/$name.cams.osm.pbf"
+            ls -lh "work/$name.camseq"
             rm -f "work/$name.osm.pbf"
             osmium export "work/$name.filtered.osm.pbf" \
               -c build/export-config.json \
@@ -103,6 +113,11 @@ jobs:
         run: |
           python3 build/build_speed_db.py work speed
           ls -lh speed
+
+      - name: Build radar file (speed cameras)
+        run: |
+          python3 build/build_radars.py work radars-out
+          ls -lh radars-out
 
       - name: Write manifest
         run: |
@@ -129,5 +144,6 @@ jobs:
         run: |
           gh release delete latest --yes --cleanup-tag || true
           gh release create latest restrictions.db.gz manifest.json speed/speed-manifest.json speed/speedlimits-*.db.gz \
+            radars-out/radars-osm.json.gz radars-out/radar-manifest.json \
             --title "Truck restrictions $(date -u +%Y-%m-%d)" \
             --notes "Built from OpenStreetMap (c) OpenStreetMap contributors, ODbL 1.0."
