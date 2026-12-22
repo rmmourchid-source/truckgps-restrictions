@@ -1,24 +1,24 @@
 {
-  "version_code": 126,
-  "version_name": "2.15.10",
+  "version_code": 129,
+  "version_name": "2.15.13",
   "min_version_code": 0,
   "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• Radars ahead stay on the map when you zoom or move it; passed radars disappear.\n• New drivers can ask for a free licence on WhatsApp from the licence screen.",
-    "ar": "• الرادارات القادمة تبقى على الخريطة عند التكبير أو التحريك، والرادارات التي تجاوزتها تختفي.\n• يمكن للسائقين الجدد طلب ترخيص مجاني عبر واتساب من شاشة الترخيص.",
-    "fr": "• Les radars à venir restent sur la carte quand vous zoomez ou la déplacez ; les radars passés disparaissent.\n• Les nouveaux chauffeurs peuvent demander une licence gratuite sur WhatsApp depuis l'écran licence.",
-    "es": "• Los radares por delante siguen en el mapa al hacer zoom o moverlo; los ya pasados desaparecen.\n• Los nuevos conductores pueden pedir una licencia gratis por WhatsApp desde la pantalla de licencia.",
-    "ru": "• Радары впереди остаются на карте при масштабировании и перемещении; пройденные исчезают.\n• Новые водители могут запросить бесплатную лицензию в WhatsApp на экране лицензии.",
-    "de": "• Kommende Blitzer bleiben beim Zoomen oder Verschieben auf der Karte; passierte verschwinden.\n• Neue Fahrer können auf dem Lizenzbildschirm per WhatsApp eine kostenlose Lizenz anfragen."
+    "en": "• New: Share trip live. Share button on the navigation screen (or Menu → Share trip live), send the link on WhatsApp: family or the company follow the truck on a map, with arrival time and km left. No app needed for them.\n• White turn arrow on the blue route.",
+    "ar": "• جديد: مشاركة الرحلة مباشرة. زر المشاركة في شاشة الملاحة (أو القائمة ← مشاركة الرحلة مباشرة)، وأرسل الرابط عبر واتساب: تتابع العائلة أو الشركة الشاحنة على الخريطة مع وقت الوصول والمسافة المتبقية، دون تطبيق.\n• سهم أبيض للانعطاف على الخط الأزرق.",
+    "fr": "• Nouveau : partager le trajet en direct. bouton de partage sur l'écran de navigation (ou Menu → Partager le trajet), envoyez le lien sur WhatsApp : la famille ou l'entreprise suit le camion sur une carte, avec l'heure d'arrivée et les km restants. Sans application.\n• Flèche blanche de direction sur l'itinéraire bleu.",
+    "es": "• Nuevo: compartir el viaje en directo. botón de compartir en la pantalla de navegación (o Menú → Compartir viaje), envía el enlace por WhatsApp: la familia o la empresa siguen el camión en un mapa, con hora de llegada y km restantes. Sin app.\n• Flecha blanca de giro sobre la ruta azul.",
+    "ru": "• Новое: трансляция поездки. кнопка на экране навигации (или Меню → Поделиться поездкой), отправьте ссылку в WhatsApp: семья или компания видят грузовик на карте, время прибытия и остаток км. Без приложения.\n• Белая стрелка поворота на синем маршруте.",
+    "de": "• Neu: Fahrt live teilen. Teilen-Taste im Navigationsbildschirm (oder Menü → Fahrt live teilen), Link per WhatsApp senden: Familie oder Firma sehen den Lkw auf der Karte, mit Ankunftszeit und Rest-km. Ohne App.\n• Weißer Abbiegepfeil auf der blauen Route."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
-    "incidents_per_phone_month": 250,
+    "incidents_per_phone_month": 1500,
     "incident_interval_min": 10,
     "map_while_navigating": true,
-    "map_minutes_per_phone_month": 1800
+    "map_minutes_per_phone_month": 3000
   },
   "geoapify": {
     "matching_per_phone_day": 300
