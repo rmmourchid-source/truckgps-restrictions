@@ -1,17 +1,17 @@
 {
-  "version_code": 129,
-  "version_name": "2.15.13",
+  "version_code": 130,
+  "version_name": "2.15.14",
   "min_version_code": 0,
   "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• New: Share trip live. Share button on the navigation screen (or Menu → Share trip live), send the link on WhatsApp: family or the company follow the truck on a map, with arrival time and km left. No app needed for them.\n• White turn arrow on the blue route.",
-    "ar": "• جديد: مشاركة الرحلة مباشرة. زر المشاركة في شاشة الملاحة (أو القائمة ← مشاركة الرحلة مباشرة)، وأرسل الرابط عبر واتساب: تتابع العائلة أو الشركة الشاحنة على الخريطة مع وقت الوصول والمسافة المتبقية، دون تطبيق.\n• سهم أبيض للانعطاف على الخط الأزرق.",
-    "fr": "• Nouveau : partager le trajet en direct. bouton de partage sur l'écran de navigation (ou Menu → Partager le trajet), envoyez le lien sur WhatsApp : la famille ou l'entreprise suit le camion sur une carte, avec l'heure d'arrivée et les km restants. Sans application.\n• Flèche blanche de direction sur l'itinéraire bleu.",
-    "es": "• Nuevo: compartir el viaje en directo. botón de compartir en la pantalla de navegación (o Menú → Compartir viaje), envía el enlace por WhatsApp: la familia o la empresa siguen el camión en un mapa, con hora de llegada y km restantes. Sin app.\n• Flecha blanca de giro sobre la ruta azul.",
-    "ru": "• Новое: трансляция поездки. кнопка на экране навигации (или Меню → Поделиться поездкой), отправьте ссылку в WhatsApp: семья или компания видят грузовик на карте, время прибытия и остаток км. Без приложения.\n• Белая стрелка поворота на синем маршруте.",
-    "de": "• Neu: Fahrt live teilen. Teilen-Taste im Navigationsbildschirm (oder Menü → Fahrt live teilen), Link per WhatsApp senden: Familie oder Firma sehen den Lkw auf der Karte, mit Ankunftszeit und Rest-km. Ohne App.\n• Weißer Abbiegepfeil auf der blauen Route."
+    "en": "• New first-start setup: language, your truck, and keeping the GPS working (battery saving).\n• Automatic problem reports so issues get fixed fast (can be switched off in the menu).\n• Share trip live: share button on the navigation screen.",
+    "ar": "• إعداد جديد عند أول تشغيل: اللغة، شاحنتك، والحفاظ على عمل GPS (توفير البطارية).\n• تقارير مشاكل تلقائية لإصلاح الأعطال بسرعة (يمكن إيقافها من القائمة).\n• مشاركة الرحلة مباشرة: زر المشاركة في شاشة الملاحة.",
+    "fr": "• Nouvelle configuration au premier démarrage : langue, votre camion et GPS toujours actif (économie de batterie).\n• Rapports de problème automatiques pour corriger vite (désactivables dans le menu).\n• Partage du trajet en direct : bouton sur l'écran de navigation.",
+    "es": "• Nueva configuración inicial: idioma, tu camión y GPS siempre activo (ahorro de batería).\n• Informes de problemas automáticos para corregir rápido (se pueden desactivar en el menú).\n• Compartir viaje en directo: botón en la pantalla de navegación.",
+    "ru": "• Новая первичная настройка: язык, ваш грузовик и стабильная работа GPS (экономия батареи).\n• Автоматические отчёты об ошибках (можно отключить в меню).\n• Трансляция поездки: кнопка на экране навигации.",
+    "de": "• Neue Ersteinrichtung: Sprache, Ihr Lkw und GPS im Hintergrund (Akkusparen).\n• Automatische Problemberichte für schnelle Fehlerbehebung (im Menü abschaltbar).\n• Fahrt live teilen: Taste im Navigationsbildschirm."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
