@@ -1,17 +1,17 @@
 {
-  "version_code": 130,
-  "version_name": "2.15.14",
+  "version_code": 131,
+  "version_name": "2.15.15",
   "min_version_code": 0,
   "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• New first-start setup: language, your truck, and keeping the GPS working (battery saving).\n• Automatic problem reports so issues get fixed fast (can be switched off in the menu).\n• Share trip live: share button on the navigation screen.",
-    "ar": "• إعداد جديد عند أول تشغيل: اللغة، شاحنتك، والحفاظ على عمل GPS (توفير البطارية).\n• تقارير مشاكل تلقائية لإصلاح الأعطال بسرعة (يمكن إيقافها من القائمة).\n• مشاركة الرحلة مباشرة: زر المشاركة في شاشة الملاحة.",
-    "fr": "• Nouvelle configuration au premier démarrage : langue, votre camion et GPS toujours actif (économie de batterie).\n• Rapports de problème automatiques pour corriger vite (désactivables dans le menu).\n• Partage du trajet en direct : bouton sur l'écran de navigation.",
-    "es": "• Nueva configuración inicial: idioma, tu camión y GPS siempre activo (ahorro de batería).\n• Informes de problemas automáticos para corregir rápido (se pueden desactivar en el menú).\n• Compartir viaje en directo: botón en la pantalla de navegación.",
-    "ru": "• Новая первичная настройка: язык, ваш грузовик и стабильная работа GPS (экономия батареи).\n• Автоматические отчёты об ошибках (можно отключить в меню).\n• Трансляция поездки: кнопка на экране навигации.",
-    "de": "• Neue Ersteinrichtung: Sprache, Ihr Lkw und GPS im Hintergrund (Akkusparen).\n• Automatische Problemberichte für schnelle Fehlerbehebung (im Menü abschaltbar).\n• Fahrt live teilen: Taste im Navigationsbildschirm."
+    "en": "• Traffic warnings (road closed, accident, roadworks) now appear from 4 km, heavy traffic from 3 km.\n• Speed limit: no more short wrong limits from a motorway exit next to your road.",
+    "ar": "• تحذيرات المرور (طريق مغلق، حادث، أشغال) تظهر الآن من 4 كم، والازدحام من 3 كم.\n• حد السرعة: لا مزيد من الحدود الخاطئة القصيرة من مخرج الطريق السيار المجاور.",
+    "fr": "• Les alertes trafic (route fermée, accident, travaux) apparaissent désormais à 4 km, les bouchons à 3 km.\n• Limitation de vitesse : plus de fausse limite brève venant d'une bretelle de sortie voisine.",
+    "es": "• Los avisos de tráfico (carretera cortada, accidente, obras) aparecen ahora a 4 km, los atascos a 3 km.\n• Límite de velocidad: ya no aparecen límites erróneos breves de una salida de autopista cercana.",
+    "ru": "• Предупреждения (дорога закрыта, авария, ремонт) теперь с 4 км, пробки с 3 км.\n• Ограничение скорости: больше нет кратких ошибочных значений от соседнего съезда.",
+    "de": "• Verkehrswarnungen (Sperrung, Unfall, Baustelle) erscheinen jetzt ab 4 km, Stau ab 3 km.\n• Tempolimit: keine kurzen falschen Limits mehr von einer benachbarten Ausfahrt."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
