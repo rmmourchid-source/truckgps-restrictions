@@ -1,17 +1,17 @@
 {
-  "version_code": 131,
-  "version_name": "2.15.15",
+  "version_code": 134,
+  "version_name": "2.15.18",
   "min_version_code": 0,
   "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• Traffic warnings (road closed, accident, roadworks) now appear from 4 km, heavy traffic from 3 km.\n• Speed limit: no more short wrong limits from a motorway exit next to your road.",
-    "ar": "• تحذيرات المرور (طريق مغلق، حادث، أشغال) تظهر الآن من 4 كم، والازدحام من 3 كم.\n• حد السرعة: لا مزيد من الحدود الخاطئة القصيرة من مخرج الطريق السيار المجاور.",
-    "fr": "• Les alertes trafic (route fermée, accident, travaux) apparaissent désormais à 4 km, les bouchons à 3 km.\n• Limitation de vitesse : plus de fausse limite brève venant d'une bretelle de sortie voisine.",
-    "es": "• Los avisos de tráfico (carretera cortada, accidente, obras) aparecen ahora a 4 km, los atascos a 3 km.\n• Límite de velocidad: ya no aparecen límites erróneos breves de una salida de autopista cercana.",
-    "ru": "• Предупреждения (дорога закрыта, авария, ремонт) теперь с 4 км, пробки с 3 км.\n• Ограничение скорости: больше нет кратких ошибочных значений от соседнего съезда.",
-    "de": "• Verkehrswarnungen (Sperrung, Unfall, Baustelle) erscheinen jetzt ab 4 km, Stau ab 3 km.\n• Tempolimit: keine kurzen falschen Limits mehr von einer benachbarten Ausfahrt."
+    "en": "• New: 7 days free for new drivers — everything open, no payment.\n• Free trial pill and reminder before it ends, with Buy on WhatsApp.\n• Privacy screen: new point about the optional WhatsApp number.",
+    "ar": "• جديد: 7 أيام مجانية للسائقين الجدد — كل شيء مفتوح وبدون دفع.\n• شارة التجربة المجانية وتذكير قبل انتهائها، مع زر الشراء عبر واتساب.\n• شاشة الخصوصية: نقطة جديدة حول رقم واتساب الاختياري.",
+    "fr": "• Nouveau : 7 jours gratuits pour les nouveaux conducteurs — tout est ouvert, sans paiement.\n• Badge d'essai gratuit et rappel avant la fin, avec Acheter sur WhatsApp.\n• Écran de confidentialité : nouveau point sur le numéro WhatsApp facultatif.",
+    "es": "• Nuevo: 7 días gratis para conductores nuevos — todo abierto, sin pago.\n• Etiqueta de prueba gratuita y aviso antes del final, con Comprar por WhatsApp.\n• Pantalla de privacidad: nuevo punto sobre el número de WhatsApp opcional.",
+    "ru": "• Новое: 7 бесплатных дней для новых водителей — всё открыто, без оплаты.\n• Значок пробного периода и напоминание перед окончанием, с покупкой через WhatsApp.\n• Экран конфиденциальности: новый пункт о необязательном номере WhatsApp.",
+    "de": "• Neu: 7 Tage gratis für neue Fahrer — alles offen, ohne Zahlung.\n• Gratis-Test-Anzeige und Erinnerung vor dem Ende, mit Kauf per WhatsApp.\n• Datenschutz-Bildschirm: neuer Punkt zur freiwilligen WhatsApp-Nummer."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
@@ -26,5 +26,10 @@
   "routing": {
     "send_heading": true
   },
-  "support_whatsapp": ""
+  "support_whatsapp": "212621669791",
+  "car_mode": false,
+  "prices": {
+    "month": "",
+    "year": ""
+  }
 }
