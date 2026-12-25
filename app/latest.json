@@ -17,11 +17,11 @@
     "snap_per_phone_month": 0,
     "incidents_per_phone_month": 1500,
     "incident_interval_min": 10,
-    "map_while_navigating": true,
-    "map_minutes_per_phone_month": 3000
+    "map_while_navigating": false,
+    "map_minutes_per_phone_month": 0
   },
   "geoapify": {
-    "matching_per_phone_day": 300
+    "matching_per_phone_day": 500
   },
   "routing": {
     "send_heading": true
