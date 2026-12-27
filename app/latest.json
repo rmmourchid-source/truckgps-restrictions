@@ -1,17 +1,17 @@
 {
-  "version_code": 134,
-  "version_name": "2.15.18",
+  "version_code": 136,
+  "version_name": "2.15.20",
   "min_version_code": 0,
   "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• New: 7 days free for new drivers — everything open, no payment.\n• Free trial pill and reminder before it ends, with Buy on WhatsApp.\n• Privacy screen: new point about the optional WhatsApp number.",
-    "ar": "• جديد: 7 أيام مجانية للسائقين الجدد — كل شيء مفتوح وبدون دفع.\n• شارة التجربة المجانية وتذكير قبل انتهائها، مع زر الشراء عبر واتساب.\n• شاشة الخصوصية: نقطة جديدة حول رقم واتساب الاختياري.",
-    "fr": "• Nouveau : 7 jours gratuits pour les nouveaux conducteurs — tout est ouvert, sans paiement.\n• Badge d'essai gratuit et rappel avant la fin, avec Acheter sur WhatsApp.\n• Écran de confidentialité : nouveau point sur le numéro WhatsApp facultatif.",
-    "es": "• Nuevo: 7 días gratis para conductores nuevos — todo abierto, sin pago.\n• Etiqueta de prueba gratuita y aviso antes del final, con Comprar por WhatsApp.\n• Pantalla de privacidad: nuevo punto sobre el número de WhatsApp opcional.",
-    "ru": "• Новое: 7 бесплатных дней для новых водителей — всё открыто, без оплаты.\n• Значок пробного периода и напоминание перед окончанием, с покупкой через WhatsApp.\n• Экран конфиденциальности: новый пункт о необязательном номере WhatsApp.",
-    "de": "• Neu: 7 Tage gratis für neue Fahrer — alles offen, ohne Zahlung.\n• Gratis-Test-Anzeige und Erinnerung vor dem Ende, mit Kauf per WhatsApp.\n• Datenschutz-Bildschirm: neuer Punkt zur freiwilligen WhatsApp-Nummer."
+    "en": "• New: via points. Long-press the map and tap \"Go via here\" to force the route through a bridge, town or road (up to 5). They stay in the route after a reroute.",
+    "ar": "• جديد: نقاط العبور. اضغط مطولاً على الخريطة ثم \"المرور من هنا\" لإجبار المسار على المرور عبر جسر أو مدينة أو طريق (حتى 5). تبقى في المسار بعد إعادة الحساب.",
+    "fr": "• Nouveau : points de passage. Appui long sur la carte puis « Passer par ici » pour forcer l'itinéraire par un pont, une ville ou une route (jusqu'à 5). Ils restent après un recalcul.",
+    "es": "• Nuevo: puntos de paso. Mantén pulsado el mapa y toca «Pasar por aquí» para forzar la ruta por un puente, ciudad o carretera (hasta 5). Se mantienen tras recalcular.",
+    "ru": "• Новое: промежуточные точки. Долгое нажатие на карту → «Ехать через эту точку», чтобы маршрут прошёл через мост, город или дорогу (до 5). Сохраняются при перерасчёте.",
+    "de": "• Neu: Zwischenziele. Lange auf die Karte drücken → „Über hier fahren“, um die Route über eine Brücke, Stadt oder Straße zu zwingen (bis zu 5). Sie bleiben nach einer Neuberechnung."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
@@ -21,7 +21,7 @@
     "map_minutes_per_phone_month": 0
   },
   "geoapify": {
-    "matching_per_phone_day": 500
+    "matching_per_phone_day": 300
   },
   "routing": {
     "send_heading": true
