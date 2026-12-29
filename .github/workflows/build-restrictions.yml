@@ -67,6 +67,14 @@ jobs:
               nw/maxweight nw/maxweight:hgv nw/maxweightrating nw/maxweightrating:hgv \
               nw/maxaxleload nw/maxaxleload:hgv \
               w/hgv=no w/goods=no w/hgv_articulated=no w/trailer=no w/overtaking:hgv=no \
+              w/maxheight:forward w/maxheight:backward w/maxwidth:forward w/maxwidth:backward \
+              w/maxlength:forward w/maxlength:backward \
+              w/maxweight:forward w/maxweight:backward w/maxweight:hgv:forward w/maxweight:hgv:backward \
+              w/maxweightrating:forward w/maxweightrating:backward \
+              w/maxaxleload:forward w/maxaxleload:backward \
+              w/hgv:forward=no w/hgv:backward=no w/goods:forward=no w/goods:backward=no \
+              w/hgv_articulated:forward=no w/hgv_articulated:backward=no \
+              w/trailer:forward=no w/trailer:backward=no \
               w/hgv=destination,delivery w/goods=destination,delivery \
               w/bridge w/man_made=bridge \
               -o "work/$name.filtered.osm.pbf" --overwrite
