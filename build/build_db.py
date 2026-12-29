@@ -34,6 +34,11 @@ PHYSICAL_KEYS = {
     "maxaxleload", "maxaxleload:hgv",
 }
 ACCESS_NO_KEYS = {"hgv", "goods", "hgv_articulated", "trailer", "overtaking:hgv"}
+# One-direction signs (TruckGPS 2.15.22): maxweight:backward=3.5, hgv:forward=no ...
+# The app applies them only when the route drives that direction of the way.
+DIRECTIONS = (":forward", ":backward")
+PHYSICAL_KEYS = PHYSICAL_KEYS | {k + d for k in PHYSICAL_KEYS for d in DIRECTIONS}
+ACCESS_NO_KEYS = ACCESS_NO_KEYS | {k + d for k in ACCESS_NO_KEYS for d in DIRECTIONS}
 CONTEXT_KEYS = {
     "highway", "bridge", "tunnel", "man_made", "layer", "name", "ref",
     "oneway", "access", "motor_vehicle", "barrier",
