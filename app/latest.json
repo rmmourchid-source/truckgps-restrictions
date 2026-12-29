@@ -1,17 +1,17 @@
 {
-  "version_code": 137,
-  "version_name": "2.15.21",
+  "version_code": 138,
+  "version_name": "2.15.22",
   "min_version_code": 0,
   "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• Calmer truck-sign warnings: no more recalculation loops or \"+17\" lists. Short detours (up to 10 min) are taken by themselves, a longer one is asked once.\n• \"Signs to check\" list, grouped: near your start/destination, and on the route.\n• Signs on roads that only cross your route (bridges, underpasses) are no longer shown.\n• The START confirmation stays only for bridges or tunnels lower or narrower than your truck.",
-    "ar": "• تنبيهات إشارات الشاحنات أهدأ: لا مزيد من إعادة الحساب المتكررة أو قوائم \"+17\". التحويلات القصيرة (حتى 10 دقائق) تؤخذ تلقائياً، والأطول يُسأل عنها مرة واحدة.\n• قائمة \"إشارات للتحقق\" مجمّعة: قرب الانطلاق/الوجهة، وعلى المسار.\n• لم تعد تظهر إشارات الطرق التي تتقاطع فقط مع مسارك (الجسور، الأنفاق السفلية).\n• تأكيد البدء يبقى فقط للجسور أو الأنفاق الأقل ارتفاعاً أو الأضيق من شاحنتك.",
-    "fr": "• Alertes panneaux camion plus calmes : fini les recalculs en boucle et les listes « +17 ». Les petits détours (jusqu'à 10 min) sont pris d'eux-mêmes, un plus long est demandé une fois.\n• Liste « Panneaux à vérifier », groupée : près du départ/de l'arrivée, et sur l'itinéraire.\n• Les panneaux des routes qui croisent seulement l'itinéraire (ponts, passages inférieurs) ne sont plus affichés.\n• La confirmation au DÉMARRAGE reste seulement pour les ponts ou tunnels plus bas ou plus étroits que votre camion.",
-    "es": "• Avisos de señales para camiones más tranquilos: sin recálculos en bucle ni listas «+17». Los desvíos cortos (hasta 10 min) se toman solos, uno más largo se pregunta una vez.\n• Lista «Señales a revisar», agrupada: cerca de la salida/destino y en la ruta.\n• Ya no se muestran las señales de carreteras que solo cruzan tu ruta (puentes, pasos inferiores).\n• La confirmación al INICIAR queda solo para puentes o túneles más bajos o estrechos que tu camión.",
-    "ru": "• Спокойнее предупреждения о знаках: без бесконечных перерасчётов и списков «+17». Короткий объезд (до 10 мин) выбирается сам, о длинном спросят один раз.\n• Список «Знаки для проверки» по группам: у начала/цели и на маршруте.\n• Знаки дорог, которые лишь пересекают маршрут (мосты, проезды под ними), больше не показываются.\n• Подтверждение при старте осталось только для мостов и тоннелей ниже или уже вашего грузовика.",
-    "de": "• Ruhigere Lkw-Schild-Warnungen: keine Neuberechnungs-Schleifen und „+17“-Listen mehr. Kurze Umfahrungen (bis 10 Min) werden selbst genommen, eine längere wird einmal erfragt.\n• Liste „Zu prüfende Schilder“, gruppiert: nahe Start/Ziel und auf der Route.\n• Schilder auf Straßen, die die Route nur kreuzen (Brücken, Unterführungen), werden nicht mehr gezeigt.\n• Die START-Bestätigung bleibt nur für Brücken oder Tunnel, die niedriger oder schmaler als Ihr Lkw sind."
+    "en": "• Truck signs that apply in one direction only (e.g. no 3.5 t heading south, trucks allowed heading north) are now warned only when your route goes that way.\n• If the TruckGPS map look fails to load (weak signal), it comes back by itself a few minutes later.\n• \"Then immediately → Turn right\" instead of \"Then Now\".",
+    "ar": "• إشارات الشاحنات التي تخص اتجاهاً واحداً فقط (مثلاً ممنوع 3.5 طن جنوباً ومسموح شمالاً) لا تُنبَّه إلا إذا كان مسارك في ذلك الاتجاه.\n• إذا لم يظهر شكل خريطة TruckGPS (إشارة ضعيفة)، يعود تلقائياً بعد بضع دقائق.\n• \"ثم مباشرة ← انعطف يميناً\" بدلاً من \"ثم الآن\".",
+    "fr": "• Les panneaux camion valables dans un seul sens (ex. 3,5 t interdit vers le sud, autorisé vers le nord) ne sont signalés que si votre itinéraire va dans ce sens.\n• Si l'aspect de carte TruckGPS ne se charge pas (signal faible), il revient de lui-même quelques minutes plus tard.\n• « Puis immédiatement → Tournez à droite » au lieu de « Puis Maintenant ».",
+    "es": "• Las señales de camión que valen en un solo sentido (p. ej. prohibido 3,5 t hacia el sur, permitido hacia el norte) solo se avisan si tu ruta va en ese sentido.\n• Si el aspecto del mapa TruckGPS no carga (poca señal), vuelve solo unos minutos después.\n• «Justo después → Gira a la derecha» en lugar de «Después Ahora».",
+    "ru": "• Знаки для грузовиков, действующие только в одном направлении (напр. 3,5 т запрещено на юг, разрешено на север), теперь показываются, только если маршрут идёт в эту сторону.\n• Если вид карты TruckGPS не загрузился (слабый сигнал), он сам вернётся через несколько минут.\n• «Сразу после → Поверните направо» вместо «Затем Сейчас».",
+    "de": "• Lkw-Schilder, die nur in einer Richtung gelten (z. B. 3,5 t nach Süden verboten, nach Norden erlaubt), werden nur gewarnt, wenn Ihre Route in diese Richtung führt.\n• Lädt die TruckGPS-Kartenansicht nicht (schwaches Signal), kommt sie ein paar Minuten später von selbst zurück.\n• „Direkt danach → Rechts abbiegen“ statt „Dann Jetzt“."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
