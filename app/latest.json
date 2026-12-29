@@ -1,17 +1,17 @@
 {
-  "version_code": 138,
-  "version_name": "2.15.22",
+  "version_code": 139,
+  "version_name": "2.15.23",
   "min_version_code": 0,
   "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• Truck signs that apply in one direction only (e.g. no 3.5 t heading south, trucks allowed heading north) are now warned only when your route goes that way.\n• If the TruckGPS map look fails to load (weak signal), it comes back by itself a few minutes later.\n• \"Then immediately → Turn right\" instead of \"Then Now\".",
-    "ar": "• إشارات الشاحنات التي تخص اتجاهاً واحداً فقط (مثلاً ممنوع 3.5 طن جنوباً ومسموح شمالاً) لا تُنبَّه إلا إذا كان مسارك في ذلك الاتجاه.\n• إذا لم يظهر شكل خريطة TruckGPS (إشارة ضعيفة)، يعود تلقائياً بعد بضع دقائق.\n• \"ثم مباشرة ← انعطف يميناً\" بدلاً من \"ثم الآن\".",
-    "fr": "• Les panneaux camion valables dans un seul sens (ex. 3,5 t interdit vers le sud, autorisé vers le nord) ne sont signalés que si votre itinéraire va dans ce sens.\n• Si l'aspect de carte TruckGPS ne se charge pas (signal faible), il revient de lui-même quelques minutes plus tard.\n• « Puis immédiatement → Tournez à droite » au lieu de « Puis Maintenant ».",
-    "es": "• Las señales de camión que valen en un solo sentido (p. ej. prohibido 3,5 t hacia el sur, permitido hacia el norte) solo se avisan si tu ruta va en ese sentido.\n• Si el aspecto del mapa TruckGPS no carga (poca señal), vuelve solo unos minutos después.\n• «Justo después → Gira a la derecha» en lugar de «Después Ahora».",
-    "ru": "• Знаки для грузовиков, действующие только в одном направлении (напр. 3,5 т запрещено на юг, разрешено на север), теперь показываются, только если маршрут идёт в эту сторону.\n• Если вид карты TruckGPS не загрузился (слабый сигнал), он сам вернётся через несколько минут.\n• «Сразу после → Поверните направо» вместо «Затем Сейчас».",
-    "de": "• Lkw-Schilder, die nur in einer Richtung gelten (z. B. 3,5 t nach Süden verboten, nach Norden erlaubt), werden nur gewarnt, wenn Ihre Route in diese Richtung führt.\n• Lädt die TruckGPS-Kartenansicht nicht (schwaches Signal), kommt sie ein paar Minuten später von selbst zurück.\n• „Direkt danach → Rechts abbiegen“ statt „Dann Jetzt“."
+    "en": "• New: report a truck sign the map doesn't know. While driving, one tap on the round sign button saves the spot; when parked, choose the sign, the limit and the direction, and add a photo if you like.\n• Menu → \"My sign reports\" shows what happened to each report. Once a sign is on the map, every TruckGPS driver gets the warning.",
+    "ar": "• جديد: أبلغ عن إشارة شاحنات لا تعرفها الخريطة. أثناء القيادة، ضغطة واحدة على زر الإشارة الدائري تحفظ المكان؛ وعند التوقف اختر الإشارة والحد والاتجاه، وأضف صورة إن شئت.\n• القائمة ← \"بلاغاتي عن الإشارات\" تُظهر مصير كل بلاغ. عندما تُضاف الإشارة إلى الخريطة، يحصل كل سائقي TruckGPS على التنبيه.",
+    "fr": "• Nouveau : signalez un panneau camion que la carte ne connaît pas. En roulant, un appui sur le bouton rond enregistre l'endroit ; à l'arrêt, choisissez le panneau, la limite et le sens, et ajoutez une photo si vous voulez.\n• Menu → « Mes panneaux signalés » montre le suivi de chaque signalement. Une fois sur la carte, tous les conducteurs TruckGPS ont l'alerte.",
+    "es": "• Nuevo: avise de una señal para camiones que el mapa no conoce. Al conducir, un toque en el botón redondo guarda el lugar; al aparcar, elija la señal, el límite y el sentido, y añada una foto si quiere.\n• Menú → «Mis señales enviadas» muestra qué pasó con cada aviso. Cuando la señal está en el mapa, todos los conductores de TruckGPS reciben el aviso.",
+    "ru": "• Новое: сообщите о знаке для грузовиков, которого нет на карте. В пути одно нажатие на круглую кнопку знака сохраняет место; на стоянке выберите знак, ограничение и направление, при желании добавьте фото.\n• Меню → «Мои сообщения о знаках» показывает, что стало с каждым сообщением. Когда знак на карте, все водители TruckGPS получают предупреждение.",
+    "de": "• Neu: ein Lkw-Schild melden, das die Karte nicht kennt. Beim Fahren speichert ein Tipp auf den runden Schild-Knopf die Stelle; beim Parken Schild, Wert und Richtung wählen, auf Wunsch mit Foto.\n• Menü → „Meine Schild-Meldungen“ zeigt, was aus jeder Meldung wurde. Ist das Schild auf der Karte, bekommt jeder TruckGPS-Fahrer die Warnung."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
