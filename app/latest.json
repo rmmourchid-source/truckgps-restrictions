@@ -1,17 +1,18 @@
 {
-  "version_code": 139,
-  "version_name": "2.15.23",
+  "version_code": 140,
+  "version_name": "2.15.24",
   "min_version_code": 0,
   "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• New: report a truck sign the map doesn't know. While driving, one tap on the round sign button saves the spot; when parked, choose the sign, the limit and the direction, and add a photo if you like.\n• Menu → \"My sign reports\" shows what happened to each report. Once a sign is on the map, every TruckGPS driver gets the warning.",
-    "ar": "• جديد: أبلغ عن إشارة شاحنات لا تعرفها الخريطة. أثناء القيادة، ضغطة واحدة على زر الإشارة الدائري تحفظ المكان؛ وعند التوقف اختر الإشارة والحد والاتجاه، وأضف صورة إن شئت.\n• القائمة ← \"بلاغاتي عن الإشارات\" تُظهر مصير كل بلاغ. عندما تُضاف الإشارة إلى الخريطة، يحصل كل سائقي TruckGPS على التنبيه.",
-    "fr": "• Nouveau : signalez un panneau camion que la carte ne connaît pas. En roulant, un appui sur le bouton rond enregistre l'endroit ; à l'arrêt, choisissez le panneau, la limite et le sens, et ajoutez une photo si vous voulez.\n• Menu → « Mes panneaux signalés » montre le suivi de chaque signalement. Une fois sur la carte, tous les conducteurs TruckGPS ont l'alerte.",
-    "es": "• Nuevo: avise de una señal para camiones que el mapa no conoce. Al conducir, un toque en el botón redondo guarda el lugar; al aparcar, elija la señal, el límite y el sentido, y añada una foto si quiere.\n• Menú → «Mis señales enviadas» muestra qué pasó con cada aviso. Cuando la señal está en el mapa, todos los conductores de TruckGPS reciben el aviso.",
-    "ru": "• Новое: сообщите о знаке для грузовиков, которого нет на карте. В пути одно нажатие на круглую кнопку знака сохраняет место; на стоянке выберите знак, ограничение и направление, при желании добавьте фото.\n• Меню → «Мои сообщения о знаках» показывает, что стало с каждым сообщением. Когда знак на карте, все водители TruckGPS получают предупреждение.",
-    "de": "• Neu: ein Lkw-Schild melden, das die Karte nicht kennt. Beim Fahren speichert ein Tipp auf den runden Schild-Knopf die Stelle; beim Parken Schild, Wert und Richtung wählen, auf Wunsch mit Foto.\n• Menü → „Meine Schild-Meldungen“ zeigt, was aus jeder Meldung wurde. Ist das Schild auf der Karte, bekommt jeder TruckGPS-Fahrer die Warnung."
+    "en": "• New language: Polish (Polski) — screens and voice guidance.\n• Choose it in Menu → App language and the voice button.",
+    "pl": "• Nowy język: polski — ekrany i wskazówki głosowe.\n• Wybierz go w Menu → Język aplikacji oraz przyciskiem głosu.\n• Jeśli telefon nie ma polskiego głosu, aplikacja otworzy ekran pobierania głosu.",
+    "ar": "• لغة جديدة: البولندية (Polski) — الشاشات والإرشاد الصوتي.\n• اخترها من القائمة ← لغة التطبيق وزر الصوت.",
+    "fr": "• Nouvelle langue : le polonais (Polski) — écrans et guidage vocal.\n• À choisir dans Menu → Langue de l'application et le bouton voix.",
+    "es": "• Nuevo idioma: polaco (Polski) — pantallas y guía por voz.\n• Elíjalo en Menú → Idioma de la aplicación y el botón de voz.",
+    "ru": "• Новый язык: польский (Polski) — экраны и голосовые подсказки.\n• Выберите его в Меню → Язык приложения и кнопкой голоса.",
+    "de": "• Neue Sprache: Polnisch (Polski) — Bildschirme und Sprachansagen.\n• In Menü → App-Sprache und über die Sprachtaste wählbar."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
