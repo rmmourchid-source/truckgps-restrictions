@@ -1,18 +1,18 @@
 {
-  "version_code": 143,
-  "version_name": "2.15.27",
+  "version_code": 144,
+  "version_name": "2.15.28",
   "min_version_code": 0,
   "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• Cleaner driving screen: the buttons on the right hide while you drive and come back when you touch the screen.\n• “Back to my position” only appears after you move the map.\n• Smaller speed display; the HGV badge only shows when there is a problem.\n• Roundabouts: no big picture over the map — the top card shows the roundabout with your exit and its number.\n• No internet: a small line at the bottom instead of a message over the lanes.\n• New round button icons.",
-    "pl": "• Czystszy ekran jazdy: przyciski po prawej chowają się w trakcie jazdy i wracają po dotknięciu ekranu.\n• „Wróć do mojej pozycji” pojawia się dopiero po przesunięciu mapy.\n• Mniejszy wskaźnik prędkości; znaczek HGV pokazuje się tylko przy problemie.\n• Ronda: bez dużego obrazka na mapie — górna karta pokazuje rondo z twoim zjazdem i jego numerem.\n• Brak internetu: mała linia na dole zamiast komunikatu na pasach ruchu.\n• Nowe ikony okrągłych przycisków.",
-    "ar": "• شاشة قيادة أنظف: الأزرار على اليمين تختفي أثناء القيادة وتعود عند لمس الشاشة.\n• زر «العودة إلى موقعي» يظهر فقط بعد تحريك الخريطة.\n• عرض أصغر للسرعة؛ شارة HGV تظهر فقط عند وجود مشكلة.\n• الدوارات: لا صورة كبيرة فوق الخريطة — البطاقة العلوية تعرض الدوار مع مخرجك ورقمه.\n• بدون إنترنت: سطر صغير في الأسفل بدل رسالة فوق المسارات.\n• أيقونات جديدة للأزرار الدائرية.",
-    "fr": "• Écran de conduite plus clair : les boutons à droite se cachent pendant la conduite et reviennent quand vous touchez l'écran.\n• « Revenir à ma position » n'apparaît qu'après avoir déplacé la carte.\n• Affichage de vitesse plus petit ; le badge PL n'apparaît qu'en cas de problème.\n• Ronds-points : plus de grande image sur la carte — la carte du haut montre le rond-point avec votre sortie et son numéro.\n• Sans internet : une petite ligne en bas au lieu d'un message sur les voies.\n• Nouvelles icônes des boutons ronds.",
-    "es": "• Pantalla de conducción más limpia: los botones de la derecha se ocultan mientras conduces y vuelven al tocar la pantalla.\n• «Volver a mi posición» solo aparece después de mover el mapa.\n• Velocidad más pequeña; el distintivo HGV solo aparece si hay un problema.\n• Rotondas: sin imagen grande sobre el mapa — la tarjeta de arriba muestra la rotonda con tu salida y su número.\n• Sin internet: una línea pequeña abajo en lugar de un mensaje sobre los carriles.\n• Nuevos iconos de los botones redondos.",
-    "ru": "• Более чистый экран вождения: кнопки справа скрываются во время движения и появляются при касании экрана.\n• «Вернуться к моей позиции» появляется только после перемещения карты.\n• Компактная скорость; значок HGV виден только при проблеме.\n• Кольца: без большой картинки на карте — верхняя карточка показывает кольцо с вашим съездом и его номером.\n• Нет интернета: маленькая строка внизу вместо сообщения поверх полос.\n• Новые значки круглых кнопок.",
-    "de": "• Aufgeräumter Fahrbildschirm: Die Tasten rechts verschwinden während der Fahrt und kommen beim Berühren des Bildschirms zurück.\n• „Zurück zu meiner Position“ erscheint erst, wenn Sie die Karte verschieben.\n• Kleinere Geschwindigkeitsanzeige; das LKW-Zeichen erscheint nur bei einem Problem.\n• Kreisverkehre: kein großes Bild über der Karte — die obere Karte zeigt den Kreisverkehr mit Ihrer Ausfahrt und ihrer Nummer.\n• Kein Internet: eine kleine Zeile unten statt einer Meldung über den Fahrspuren.\n• Neue Symbole der runden Tasten."
+    "en": "• Before START you can fold the route panel: tap “See the map” or swipe it down, and look at the whole route on the map.\n• A thin bar keeps the time, distance, arrival, truck notices and START.",
+    "pl": "• Przed startem możesz zwinąć panel trasy: stuknij „Zobacz mapę” lub przesuń go w dół i obejrzyj całą trasę na mapie.\n• Wąski pasek pokazuje czas, odległość, przyjazd, uwagi dla ciężarówek i START.",
+    "ar": "• قبل الانطلاق يمكنك طي لوحة المسار: اضغط «عرض الخريطة» أو اسحبها للأسفل لرؤية المسار كاملاً على الخريطة.\n• شريط صغير يبقى مع الوقت والمسافة والوصول وتنبيهات الشاحنات وزر البدء.",
+    "fr": "• Avant de démarrer, vous pouvez replier le panneau d'itinéraire : touchez « Voir la carte » ou faites-le glisser vers le bas pour voir tout le trajet.\n• Une barre fine garde le temps, la distance, l'arrivée, les avis camion et DÉMARRER.",
+    "es": "• Antes de iniciar puedes plegar el panel de la ruta: toca «Ver el mapa» o deslízalo hacia abajo y mira toda la ruta en el mapa.\n• Una barra fina mantiene el tiempo, la distancia, la llegada, los avisos para camiones e INICIAR.",
+    "ru": "• Перед стартом панель маршрута можно свернуть: нажмите «Смотреть карту» или смахните её вниз, чтобы увидеть весь маршрут на карте.\n• В узкой строке остаются время, расстояние, прибытие, предупреждения для грузовиков и СТАРТ.",
+    "de": "• Vor dem Start können Sie das Routenfeld einklappen: „Karte ansehen“ antippen oder nach unten wischen und die ganze Route auf der Karte sehen.\n• Eine schmale Leiste behält Zeit, Strecke, Ankunft, Lkw-Hinweise und START."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
