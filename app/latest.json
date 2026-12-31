@@ -1,18 +1,18 @@
 {
-  "version_code": 140,
-  "version_name": "2.15.24",
+  "version_code": 143,
+  "version_name": "2.15.27",
   "min_version_code": 0,
   "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• New language: Polish (Polski) — screens and voice guidance.\n• Choose it in Menu → App language and the voice button.",
-    "pl": "• Nowy język: polski — ekrany i wskazówki głosowe.\n• Wybierz go w Menu → Język aplikacji oraz przyciskiem głosu.\n• Jeśli telefon nie ma polskiego głosu, aplikacja otworzy ekran pobierania głosu.",
-    "ar": "• لغة جديدة: البولندية (Polski) — الشاشات والإرشاد الصوتي.\n• اخترها من القائمة ← لغة التطبيق وزر الصوت.",
-    "fr": "• Nouvelle langue : le polonais (Polski) — écrans et guidage vocal.\n• À choisir dans Menu → Langue de l'application et le bouton voix.",
-    "es": "• Nuevo idioma: polaco (Polski) — pantallas y guía por voz.\n• Elíjalo en Menú → Idioma de la aplicación y el botón de voz.",
-    "ru": "• Новый язык: польский (Polski) — экраны и голосовые подсказки.\n• Выберите его в Меню → Язык приложения и кнопкой голоса.",
-    "de": "• Neue Sprache: Polnisch (Polski) — Bildschirme und Sprachansagen.\n• In Menü → App-Sprache und über die Sprachtaste wählbar."
+    "en": "• Cleaner driving screen: the buttons on the right hide while you drive and come back when you touch the screen.\n• “Back to my position” only appears after you move the map.\n• Smaller speed display; the HGV badge only shows when there is a problem.\n• Roundabouts: no big picture over the map — the top card shows the roundabout with your exit and its number.\n• No internet: a small line at the bottom instead of a message over the lanes.\n• New round button icons.",
+    "pl": "• Czystszy ekran jazdy: przyciski po prawej chowają się w trakcie jazdy i wracają po dotknięciu ekranu.\n• „Wróć do mojej pozycji” pojawia się dopiero po przesunięciu mapy.\n• Mniejszy wskaźnik prędkości; znaczek HGV pokazuje się tylko przy problemie.\n• Ronda: bez dużego obrazka na mapie — górna karta pokazuje rondo z twoim zjazdem i jego numerem.\n• Brak internetu: mała linia na dole zamiast komunikatu na pasach ruchu.\n• Nowe ikony okrągłych przycisków.",
+    "ar": "• شاشة قيادة أنظف: الأزرار على اليمين تختفي أثناء القيادة وتعود عند لمس الشاشة.\n• زر «العودة إلى موقعي» يظهر فقط بعد تحريك الخريطة.\n• عرض أصغر للسرعة؛ شارة HGV تظهر فقط عند وجود مشكلة.\n• الدوارات: لا صورة كبيرة فوق الخريطة — البطاقة العلوية تعرض الدوار مع مخرجك ورقمه.\n• بدون إنترنت: سطر صغير في الأسفل بدل رسالة فوق المسارات.\n• أيقونات جديدة للأزرار الدائرية.",
+    "fr": "• Écran de conduite plus clair : les boutons à droite se cachent pendant la conduite et reviennent quand vous touchez l'écran.\n• « Revenir à ma position » n'apparaît qu'après avoir déplacé la carte.\n• Affichage de vitesse plus petit ; le badge PL n'apparaît qu'en cas de problème.\n• Ronds-points : plus de grande image sur la carte — la carte du haut montre le rond-point avec votre sortie et son numéro.\n• Sans internet : une petite ligne en bas au lieu d'un message sur les voies.\n• Nouvelles icônes des boutons ronds.",
+    "es": "• Pantalla de conducción más limpia: los botones de la derecha se ocultan mientras conduces y vuelven al tocar la pantalla.\n• «Volver a mi posición» solo aparece después de mover el mapa.\n• Velocidad más pequeña; el distintivo HGV solo aparece si hay un problema.\n• Rotondas: sin imagen grande sobre el mapa — la tarjeta de arriba muestra la rotonda con tu salida y su número.\n• Sin internet: una línea pequeña abajo en lugar de un mensaje sobre los carriles.\n• Nuevos iconos de los botones redondos.",
+    "ru": "• Более чистый экран вождения: кнопки справа скрываются во время движения и появляются при касании экрана.\n• «Вернуться к моей позиции» появляется только после перемещения карты.\n• Компактная скорость; значок HGV виден только при проблеме.\n• Кольца: без большой картинки на карте — верхняя карточка показывает кольцо с вашим съездом и его номером.\n• Нет интернета: маленькая строка внизу вместо сообщения поверх полос.\n• Новые значки круглых кнопок.",
+    "de": "• Aufgeräumter Fahrbildschirm: Die Tasten rechts verschwinden während der Fahrt und kommen beim Berühren des Bildschirms zurück.\n• „Zurück zu meiner Position“ erscheint erst, wenn Sie die Karte verschieben.\n• Kleinere Geschwindigkeitsanzeige; das LKW-Zeichen erscheint nur bei einem Problem.\n• Kreisverkehre: kein großes Bild über der Karte — die obere Karte zeigt den Kreisverkehr mit Ihrer Ausfahrt und ihrer Nummer.\n• Kein Internet: eine kleine Zeile unten statt einer Meldung über den Fahrspuren.\n• Neue Symbole der runden Tasten."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
