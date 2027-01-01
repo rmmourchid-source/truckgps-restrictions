@@ -1,18 +1,18 @@
 {
-  "version_code": 148,
-  "version_name": "2.15.32",
+  "version_code": 150,
+  "version_name": "2.15.34",
   "min_version_code": 0,
   "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• New: save your routes. Plan a route with its points, tap “Save route”, and use it again with one tap from the ★ button.\n• Save the return trip, rename or delete your routes.\n• Up to 20 points on a route (before: 5).\n• Nicer yellow flag for stops.",
-    "pl": "• Nowość: zapisuj trasy. Zaplanuj trasę z punktami, stuknij „Zapisz trasę” i użyj jej ponownie jednym stuknięciem z przycisku ★.\n• Zapisz drogę powrotną, zmień nazwę lub usuń trasę.\n• Do 20 punktów na trasie (wcześniej 5).\n• Ładniejsza żółta flaga postoju.",
-    "ar": "• جديد: احفظ مساراتك. خطط لمسار مع نقاطه، اضغط «حفظ المسار»، ثم استعمله مرة أخرى بضغطة واحدة من زر ★.\n• احفظ رحلة العودة، أو غيّر الاسم، أو احذف المسار.\n• حتى 20 نقطة في المسار (سابقًا 5).\n• علم أصفر أجمل لمحطات التوقف.",
-    "fr": "• Nouveau : enregistrez vos itinéraires. Préparez un itinéraire avec ses points, touchez « Enregistrer l'itinéraire » et réutilisez-le d'une seule touche avec le bouton ★.\n• Enregistrez le retour, renommez ou supprimez vos itinéraires.\n• Jusqu'à 20 points par itinéraire (avant : 5).\n• Drapeau jaune plus soigné pour les arrêts.",
-    "es": "• Nuevo: guarda tus rutas. Prepara una ruta con sus puntos, toca «Guardar ruta» y úsala otra vez con un toque desde el botón ★.\n• Guarda la vuelta, cambia el nombre o borra tus rutas.\n• Hasta 20 puntos por ruta (antes: 5).\n• Bandera amarilla mejor dibujada para las paradas.",
-    "ru": "• Новое: сохраняйте маршруты. Постройте маршрут с точками, нажмите «Сохранить маршрут» и используйте его снова одним нажатием через кнопку ★.\n• Сохраните обратный путь, переименуйте или удалите маршрут.\n• До 20 точек на маршруте (раньше 5).\n• Более красивый жёлтый флаг остановки.",
-    "de": "• Neu: Routen speichern. Route mit Punkten planen, „Route speichern“ antippen und mit einem Tipp über die Taste ★ wieder nutzen.\n• Rückfahrt speichern, Routen umbenennen oder löschen.\n• Bis zu 20 Punkte pro Route (vorher: 5).\n• Schönere gelbe Flagge für Halte."
+    "en": "• New: turn your phone or tablet sideways. Turn card on the left, road free on the right.\n• Bigger text and buttons on tablets.\n• “Back to my position” has a yellow ring.\n• On the phone, switch on auto-rotate.\n• Security improvement.",
+    "pl": "• Nowość: obróć telefon lub tablet poziomo. Wskazówki po lewej, droga widoczna po prawej.\n• Większy tekst i przyciski na tabletach.\n• Przycisk „Wróć do mojej pozycji” ma żółtą obwódkę.\n• W telefonie włącz automatyczne obracanie.\n• Poprawa bezpieczeństwa.",
+    "ar": "• جديد: أدر الهاتف أو الجهاز اللوحي بالعرض. التعليمات على اليسار والطريق واضح على اليمين.\n• نص وأزرار أكبر على الجهاز اللوحي.\n• زر «العودة إلى موقعي» له دائرة صفراء.\n• في الهاتف، فعّل التدوير التلقائي.\n• تحسين الأمان.",
+    "fr": "• Nouveau : tournez le téléphone ou la tablette à l'horizontale. Instructions à gauche, route dégagée à droite.\n• Texte et boutons plus grands sur tablette.\n• Le bouton « Revenir à ma position » a un cercle jaune.\n• Sur le téléphone, activez la rotation automatique.\n• Amélioration de la sécurité.",
+    "es": "• Nuevo: gira el móvil o la tableta en horizontal. Indicaciones a la izquierda y carretera libre a la derecha.\n• Texto y botones más grandes en tabletas.\n• El botón «Volver a mi posición» tiene un círculo amarillo.\n• En el móvil, activa el giro automático.\n• Mejora de seguridad.",
+    "ru": "• Новое: поверните телефон или планшет горизонтально. Подсказки слева, дорога открыта справа.\n• Более крупный текст и кнопки на планшетах.\n• У кнопки «Вернуться к моей позиции» жёлтое кольцо.\n• На телефоне включите автоповорот.\n• Улучшена безопасность.",
+    "de": "• Neu: Handy oder Tablet quer drehen. Anweisungen links, freie Straße rechts.\n• Größere Schrift und Tasten auf Tablets.\n• „Zurück zu meiner Position“ hat einen gelben Ring.\n• Am Handy die automatische Drehung einschalten.\n• Verbesserte Sicherheit."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
