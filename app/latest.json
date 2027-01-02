@@ -1,18 +1,18 @@
 {
-  "version_code": 151,
-  "version_name": "2.15.35",
+  "version_code": 152,
+  "version_name": "2.15.36",
   "min_version_code": 0,
   "required_grace_days": 3,
   "apk_url": "https://github.com/rmmourchid-source/truckgps-restrictions/releases/download/app/TruckGPS.apk",
   "map_style": "truckgps",
   "notes": {
-    "en": "• New: turn your phone or tablet sideways. Turn card on the left, road free on the right.\n• Bigger text and buttons on tablets.\n• “Back to my position” has a yellow ring.\n• On the phone, switch on auto-rotate.\n• Security improvement.",
-    "pl": "• Nowość: obróć telefon lub tablet poziomo. Wskazówki po lewej, droga widoczna po prawej.\n• Większy tekst i przyciski na tabletach.\n• Przycisk „Wróć do mojej pozycji” ma żółtą obwódkę.\n• W telefonie włącz automatyczne obracanie.\n• Poprawa bezpieczeństwa.",
-    "ar": "• جديد: أدر الهاتف أو الجهاز اللوحي بالعرض. التعليمات على اليسار والطريق واضح على اليمين.\n• نص وأزرار أكبر على الجهاز اللوحي.\n• زر «العودة إلى موقعي» له دائرة صفراء.\n• في الهاتف، فعّل التدوير التلقائي.\n• تحسين الأمان.",
-    "fr": "• Nouveau : tournez le téléphone ou la tablette à l'horizontale. Instructions à gauche, route dégagée à droite.\n• Texte et boutons plus grands sur tablette.\n• Le bouton « Revenir à ma position » a un cercle jaune.\n• Sur le téléphone, activez la rotation automatique.\n• Amélioration de la sécurité.",
-    "es": "• Nuevo: gira el móvil o la tableta en horizontal. Indicaciones a la izquierda y carretera libre a la derecha.\n• Texto y botones más grandes en tabletas.\n• El botón «Volver a mi posición» tiene un círculo amarillo.\n• En el móvil, activa el giro automático.\n• Mejora de seguridad.",
-    "ru": "• Новое: поверните телефон или планшет горизонтально. Подсказки слева, дорога открыта справа.\n• Более крупный текст и кнопки на планшетах.\n• У кнопки «Вернуться к моей позиции» жёлтое кольцо.\n• На телефоне включите автоповорот.\n• Улучшена безопасность.",
-    "de": "• Neu: Handy oder Tablet quer drehen. Anweisungen links, freie Straße rechts.\n• Größere Schrift und Tasten auf Tablets.\n• „Zurück zu meiner Position“ hat einen gelben Ring.\n• Am Handy die automatische Drehung einschalten.\n• Verbesserte Sicherheit."
+    "en": "• New: turn your phone or tablet sideways. Turn card on the left, road free on the right.\n• Bigger text and buttons on tablets.\n• “Back to my position” has a yellow ring.\n• On the phone, switch on auto-rotate.\n• Security improvement.\n• Fixed: a second straight blue line across curves on long routes.",
+    "pl": "• Nowość: obróć telefon lub tablet poziomo. Wskazówki po lewej, droga widoczna po prawej.\n• Większy tekst i przyciski na tabletach.\n• Przycisk „Wróć do mojej pozycji” ma żółtą obwódkę.\n• W telefonie włącz automatyczne obracanie.\n• Poprawa bezpieczeństwa.\n• Naprawiono: druga, prosta niebieska linia przecinająca zakręty na długich trasach.",
+    "ar": "• جديد: أدر الهاتف أو الجهاز اللوحي بالعرض. التعليمات على اليسار والطريق واضح على اليمين.\n• نص وأزرار أكبر على الجهاز اللوحي.\n• زر «العودة إلى موقعي» له دائرة صفراء.\n• في الهاتف، فعّل التدوير التلقائي.\n• تحسين الأمان.\n• إصلاح: خط أزرق ثانٍ مستقيم كان يقطع المنعطفات في الطرق الطويلة.",
+    "fr": "• Nouveau : tournez le téléphone ou la tablette à l'horizontale. Instructions à gauche, route dégagée à droite.\n• Texte et boutons plus grands sur tablette.\n• Le bouton « Revenir à ma position » a un cercle jaune.\n• Sur le téléphone, activez la rotation automatique.\n• Amélioration de la sécurité.\n• Corrigé : une deuxième ligne bleue droite coupait les virages sur les longs trajets.",
+    "es": "• Nuevo: gira el móvil o la tableta en horizontal. Indicaciones a la izquierda y carretera libre a la derecha.\n• Texto y botones más grandes en tabletas.\n• El botón «Volver a mi posición» tiene un círculo amarillo.\n• En el móvil, activa el giro automático.\n• Mejora de seguridad.\n• Corregido: una segunda línea azul recta que cortaba las curvas en rutas largas.",
+    "ru": "• Новое: поверните телефон или планшет горизонтально. Подсказки слева, дорога открыта справа.\n• Более крупный текст и кнопки на планшетах.\n• У кнопки «Вернуться к моей позиции» жёлтое кольцо.\n• На телефоне включите автоповорот.\n• Улучшена безопасность.\n• Исправлено: вторая прямая синяя линия, пересекавшая повороты на длинных маршрутах.",
+    "de": "• Neu: Handy oder Tablet quer drehen. Anweisungen links, freie Straße rechts.\n• Größere Schrift und Tasten auf Tablets.\n• „Zurück zu meiner Position“ hat einen gelben Ring.\n• Am Handy die automatische Drehung einschalten.\n• Verbesserte Sicherheit.\n• Behoben: eine zweite gerade blaue Linie quer durch Kurven auf langen Strecken."
   },
   "tomtom": {
     "snap_per_phone_month": 0,
